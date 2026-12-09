@@ -9,14 +9,14 @@
 .yv-sample-sub,.yv-sample-note{color:var(--yv-muted);font-size:.9rem;margin:.25rem 0 0}
 .yv-sample-switch{display:inline-flex;gap:.15rem;border:1px solid var(--yv-line);background:var(--yv-white);border-radius:100px;padding:.22rem;align-self:flex-start}
 .yv-sample-switch button,.yv-sample-option{appearance:none;cursor:pointer;font:inherit}
-.yv-sample-switch button{border:0;background:transparent;border-radius:100px;color:var(--yv-accent);font-size:.82rem;font-weight:700;min-height:40px;padding:.36rem .72rem}
+.yv-sample-switch button{border:0;background:transparent;border-radius:100px;color:var(--yv-accent);font-size:.82rem;font-weight:700;min-height:44px;padding:.36rem .72rem}
 .yv-sample-switch button[aria-pressed=true]{background:var(--yv-accent);color:var(--yv-on-accent)}
 .yv-sample-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.72fr);gap:clamp(1rem,3vw,1.7rem);align-items:start}
 .yv-sample-reading{font-size:1rem;line-height:1.85}
 .yv-sample-reading p{margin:.23rem 0;color:var(--yv-ink)}
 .yv-sample-quiz{min-width:0;margin:0;border:none;background:var(--yv-soft);border-radius:1rem;padding:1rem}
 .yv-sample-quiz .yv-sample-q{font-size:1rem;font-family:Inter,system-ui,sans-serif;font-weight:750;line-height:1.35;margin:.1rem 0 .7rem}
-.yv-sample-option{display:block;width:100%;text-align:left;padding:.5rem .7rem;min-height:42px;margin:.32rem 0;border:1px solid var(--yv-line);border-radius:.65rem;color:var(--yv-ink);background:var(--yv-white);font-size:.88rem}
+.yv-sample-option{display:block;width:100%;text-align:left;padding:.5rem .7rem;min-height:44px;margin:.32rem 0;border:1px solid var(--yv-line);border-radius:.65rem;color:var(--yv-ink);background:var(--yv-white);font-size:.88rem}
 .yv-sample-option:hover{border-color:var(--yv-accent)}
 .yv-sample-option[data-state=correct]{background:#e5f4e9;color:#183b24;border-color:#45865b}
 .yv-sample-option[data-state=wrong]{background:#ffefe9;color:#562217;border-color:#ba6d4e}
@@ -31,7 +31,12 @@ button.yv-word:hover,button.yv-word[aria-expanded=true]{background:var(--yv-word
 .yv-word-tip[hidden]{display:none}
 .yv-word-tip::after{content:"";position:absolute;top:100%;left:var(--yv-arrow,50%);transform:translateX(-50%);border:6px solid transparent;border-top-color:var(--yv-tip-bg,#240746)}
 .yv-word-tip[data-side=bottom]::after{top:auto;bottom:100%;border-top-color:transparent;border-bottom-color:var(--yv-tip-bg,#240746)}
-@media(max-width:650px){.yv-sample-grid{grid-template-columns:1fr}}
+@media(max-width:650px){
+  .yv-sample-grid{grid-template-columns:minmax(0,1fr)}
+  .yv-sample-switch{width:100%}
+  .yv-sample-switch button{flex:1}
+  .yv-sample-cta{display:grid;place-items:center;width:100%;min-height:44px;text-align:center}
+}
 /* Paletas medidas nas páginas da YV. O balão herda o tema da palavra. */
 .yv-sample[data-yv-exercise-lang="es"]{--yv-ink:var(--es-text,#fff9f2);--yv-title:var(--es-text,#fff9f2);--yv-muted:var(--es-muted,#cdb8b3);--yv-accent:var(--es-accent,#f09a4a);--yv-hover:var(--es-main,#d96745);--yv-kicker:var(--es-accent,#f09a4a);--yv-line:#d98b7c45;--yv-soft:var(--es-bg-2,#351526);--yv-paper:var(--es-bg,#210e16);--yv-white:var(--es-card,#2b1823);--yv-on-accent:var(--es-bg,#210e16);--yv-word-bg:#d9674529;--yv-word-ink:var(--es-cream,#fff7ed);--yv-word-hover:#d9674554;--yv-bubble:var(--es-accent,#f09a4a);--yv-bubble-ink:var(--es-bg,#210e16)}
 .hub .daily-link{margin-top:clamp(1.25rem,3vw,1.75rem)}
