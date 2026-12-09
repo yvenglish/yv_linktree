@@ -106,6 +106,7 @@ const ES = {
   'hub.2': '<strong>Smart Review:</strong> flashcards con repetición espaciada para no olvidar.',
   'hub.3': '<strong>Contenido real</strong> adaptado a tu nivel, como The Fluency Times.',
   'hub.4': '<strong>Certificado</strong> emitido por YV por cada módulo completado.',
+  'hub.daily': 'Probar un Daily',
 
   'about.badge': 'años estudiando idiomas',
   'about.label': 'Quién te va a acompañar',
