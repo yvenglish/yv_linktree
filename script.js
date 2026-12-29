@@ -10,19 +10,21 @@ const WHATSAPP = '5521965126480';
 
 /* ---------- Traduções (o português fica no próprio HTML) ---------- */
 const ES = {
-  'meta.title': 'YV English | Clases Particulares de Inglés y Español',
-  'meta.desc': 'Clases particulares de inglés y español, en vivo y online, con un plan hecho para tu objetivo y acompañamiento real. Agenda tu diagnóstico gratuito.',
+  'meta.title': 'Clases particulares de inglés y español online | YV English',
+  'meta.desc': 'Aprende inglés o español con clases particulares online y en vivo con Yasmin. Estudia con un plan adaptado a tu objetivo. Agenda un diagnóstico gratuito.',
 
   'nav.langs': 'Idiomas',
   'nav.method': 'Método',
   'nav.plans': 'Planes',
   'nav.faq': 'Preguntas',
   'nav.hub': 'Área del Alumno',
-  'nav.cta': 'Diagnóstico gratuito',
+  'nav.cta': 'Agendar diagnóstico gratuito',
+  'footer.whatsapp': 'Resolver dudas por WhatsApp',
 
   'hero.eyebrow': 'Clases particulares en vivo · Inglés y Español',
-  'hero.title': 'Deja de bloquearte.<br><em>Empieza a hablar.</em>',
-  'hero.sub': 'Clases particulares con Yasmin, un plan hecho para tu objetivo y acompañamiento de verdad entre una clase y otra. Sin memorizar sin sentido, sin estudiar solo.',
+  'hero.title': 'Clases particulares de inglés y español online',
+  'hero.tagline': 'Deja de bloquearte. <em>Empieza a hablar.</em>',
+  'hero.sub': 'Clases en vivo con Yasmin, a tu ritmo. Tienes un plan adaptado a tu objetivo y acompañamiento de verdad entre clases.',
   'hero.cta': 'Agendar diagnóstico gratuito',
   'hero.cta2': 'Ver planes',
   'hero.micro': '✓ Gratis &nbsp;·&nbsp; ✓ Online &nbsp;·&nbsp; ✓ Sin compromiso',
@@ -47,7 +49,7 @@ const ES = {
   'pain.5': 'Sabes la regla, pero en el momento clave la frase simplemente no sale.',
 
   'langs.label': 'Dos idiomas, un método',
-  'langs.title': 'Para quien quiere vivir el mundo, <em>no solo visitarlo.</em>',
+  'langs.title': 'Elige tu idioma: <em>inglés o español</em>',
   'langs.sub': 'Elige tu idioma — o los dos. El método, el acompañamiento y el cuidado son los mismos.',
   'langs.en.tag': 'Inglés',
   'langs.en.text': 'El idioma de la carrera global, de internet, de las películas y las series.',
@@ -63,7 +65,7 @@ const ES = {
   'langs.es.cta': 'Ver planes de español →',
 
   'method.label': 'Método YV',
-  'method.title': 'Aquí <em>no estudias solo.</em>',
+  'method.title': 'Cómo funcionan las <em>clases personalizadas</em>',
   'method.sub': 'Una profesora que conoce tu nivel, tus objetivos y tus puntos débiles — y un método pensado para que entiendas, practiques y no olvides.',
   'method.1t': 'Entiende, no memorices',
   'method.1': 'Aprendes por qué funciona la frase. Sin traducir palabra por palabra, sin memorizar sin sentido.',
@@ -76,7 +78,7 @@ const ES = {
 
   'proof.label': 'Resultados reales',
   'proof.title': 'Quien ya se desbloqueó, <em>lo cuenta.</em>',
-  'proof.cta': 'Quiero ser el próximo en desbloquearme',
+  'proof.cta': 'Agendar diagnóstico gratuito',
 
   'photos.label': 'Dentro de las clases',
   'photos.title': 'Contenido real, <em>como a ti te gusta.</em>',
@@ -97,7 +99,7 @@ const ES = {
   'steps.3': 'Recibes la recomendación del plan ideal y el camino hacia tu objetivo.',
   'steps.4t': 'Empieza a avanzar',
   'steps.4': 'Clases en vivo, Hub del Alumno, repasos y acompañamiento continuo.',
-  'steps.cta': 'Dar el primer paso ahora',
+  'steps.cta': 'Agendar diagnóstico gratuito',
 
   'hub.label': 'Hub del Alumno YV',
   'hub.title': 'La clase termina. <em>Tu progreso, no.</em>',
@@ -149,7 +151,7 @@ const ES = {
   'plans.es2.for': 'Para avanzar con constancia y empezar a conversar más rápido.',
   'plans.es2.freq': '2 clases por semana',
   'plans.es2.cta': 'Quiero el Fluidez',
-  'plans.help': '¿Dudas sobre cuál elegir? <a href="https://yvenglish.github.io/yv_novo_aluno_form/" target="_blank" rel="noopener">En el diagnóstico gratuito decidimos juntos →</a>',
+  'plans.help': '¿Dudas sobre cuál elegir? <a href="https://yvenglish.github.io/yv_novo_aluno_form/" target="_blank" rel="noopener">Agendar diagnóstico gratuito →</a>',
 
   'feat.1': 'Clases particulares en vivo',
   'feat.2': 'Materiales personalizados',
@@ -169,7 +171,7 @@ const ES = {
 
   'faq.label': 'Preguntas frecuentes',
   'faq.title': 'Antes de empezar, <em>quizás te estés preguntando…</em>',
-  'faq.more': '¿Te quedó alguna duda? <a href="https://wa.me/5521965126480" target="_blank" rel="noopener" data-wa>Escríbeme por WhatsApp.</a>',
+  'faq.more': '¿Te quedó alguna duda? <a href="https://wa.me/5521965126480" target="_blank" rel="noopener" data-wa>Resuelve tus dudas por WhatsApp.</a>',
   'faq.1q': 'Soy principiante total. ¿Es para mí?',
   'faq.1a': 'Sí. Las clases parten de tu nivel actual — los planes Foundation (inglés) y Esencial (español), por ejemplo, están pensados para quien está empezando.',
   'faq.2q': '¿Las clases son online?',
@@ -281,7 +283,12 @@ function applySiteLang(lang) {
 
   document.documentElement.lang = siteLang === 'es' ? 'es' : 'pt-BR';
   document.title = siteLang === 'es' ? ES['meta.title'] : PT_META.title;
-  document.querySelector('meta[name="description"]').content = siteLang === 'es' ? ES['meta.desc'] : PT_META.desc;
+  const description = siteLang === 'es' ? ES['meta.desc'] : PT_META.desc;
+  document.querySelector('meta[name="description"]').content = description;
+  document.querySelector('meta[property="og:title"]').content = document.title;
+  document.querySelector('meta[property="og:description"]').content = description;
+  document.querySelector('meta[name="twitter:title"]').content = document.title;
+  document.querySelector('meta[name="twitter:description"]').content = description;
 
   document.querySelectorAll('[data-site-lang]').forEach((b) => {
     const on = b.dataset.siteLang === siteLang;
