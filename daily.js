@@ -90,8 +90,8 @@
     }
   };
   const ui = {
-    pt: ['Experimente sem login','Seu primeiro Daily','Toque nas expressões destacadas para ver a tradução e responda no fim.','Inglês','Espanhol','Quer praticar com acompanhamento?','Agendar diagnóstico gratuito'],
-    es: ['Pruébalo sin iniciar sesión','Tu primer Daily','Toca las expresiones destacadas para ver la traducción y responde al final.','Inglés','Español','¿Quieres practicar con acompañamiento?','Reservar un diagnóstico gratuito']
+    pt: ['Experimente sem login','Seu primeiro Daily','Toque nas expressões destacadas para ver a tradução e responda no fim.','Inglês','Espanhol','Quer praticar com acompanhamento?','Quero uma conversa gratuita'],
+    es: ['Pruébalo sin iniciar sesión','Tu primer Daily','Toca las expresiones destacadas para ver la traducción y responde al final.','Inglés','Español','¿Quieres practicar con acompañamiento?','Quiero una conversación gratuita']
   };
   document.querySelectorAll('[data-yv-daily]').forEach(root => {
     let language = 'en';

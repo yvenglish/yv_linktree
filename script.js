@@ -11,21 +11,21 @@ const WHATSAPP = '5521965126480';
 /* ---------- Traduções (o português fica no próprio HTML) ---------- */
 const ES = {
   'meta.title': 'Clases particulares de inglés y español online | YV English',
-  'meta.desc': 'Aprende inglés o español con clases particulares online y en vivo con Yasmin. Estudia con un plan adaptado a tu objetivo. Agenda un diagnóstico gratuito.',
+  'meta.desc': 'Aprende inglés o español con clases particulares online y en vivo con Yasmin. Estudia con un plan adaptado a tu objetivo. Solicita una conversación inicial gratuita.',
 
   'nav.langs': 'Idiomas',
   'nav.method': 'Método',
   'nav.plans': 'Planes',
   'nav.faq': 'Preguntas',
   'nav.hub': 'Área del Alumno',
-  'nav.cta': 'Agendar diagnóstico gratuito',
+  'nav.cta': 'Quiero una conversación gratuita',
   'footer.whatsapp': 'Resolver dudas por WhatsApp',
 
   'hero.eyebrow': 'Clases particulares en vivo · Inglés y Español',
   'hero.title': 'Clases particulares de inglés y español online',
   'hero.tagline': 'Deja de bloquearte. <em>Empieza a hablar.</em>',
   'hero.sub': 'Clases en vivo con Yasmin, a tu ritmo. Tienes un plan adaptado a tu objetivo y acompañamiento de verdad entre clases.',
-  'hero.cta': 'Agendar diagnóstico gratuito',
+  'hero.cta': 'Quiero una conversación gratuita',
   'hero.cta2': 'Ver planes',
   'hero.micro': '✓ Gratis &nbsp;·&nbsp; ✓ Online &nbsp;·&nbsp; ✓ Sin compromiso',
   'common.student': 'alumna',
@@ -78,7 +78,7 @@ const ES = {
 
   'proof.label': 'Resultados reales',
   'proof.title': 'Quien ya se desbloqueó, <em>lo cuenta.</em>',
-  'proof.cta': 'Agendar diagnóstico gratuito',
+  'proof.cta': 'Quiero una conversación gratuita',
 
   'photos.label': 'Dentro de las clases',
   'photos.title': 'Contenido real, <em>como a ti te gusta.</em>',
@@ -93,13 +93,13 @@ const ES = {
   'steps.sub': 'Del primer contacto a la primera clase, en cuatro pasos.',
   'steps.1t': 'Completa el formulario',
   'steps.1': 'Cuéntanos rápido sobre ti, tu nivel y lo que quieres lograr.',
-  'steps.2t': 'Diagnóstico gratuito',
+  'steps.2t': 'Conversación inicial gratuita',
   'steps.2': 'Un encuentro online y sin compromiso para entender tu nivel, tu rutina y tu objetivo.',
   'steps.3t': 'Tu plan a medida',
   'steps.3': 'Recibes la recomendación del plan ideal y el camino hacia tu objetivo.',
   'steps.4t': 'Empieza a avanzar',
   'steps.4': 'Clases en vivo, Hub del Alumno, repasos y acompañamiento continuo.',
-  'steps.cta': 'Agendar diagnóstico gratuito',
+  'steps.cta': 'Quiero una conversación gratuita',
 
   'hub.label': 'Hub del Alumno YV',
   'hub.title': 'La clase termina. <em>Tu progreso, no.</em>',
@@ -151,7 +151,7 @@ const ES = {
   'plans.es2.for': 'Para avanzar con constancia y empezar a conversar más rápido.',
   'plans.es2.freq': '2 clases por semana',
   'plans.es2.cta': 'Quiero el Fluidez',
-  'plans.help': '¿Dudas sobre cuál elegir? <a href="https://yvenglish.github.io/yv_novo_aluno_form/" target="_blank" rel="noopener">Agendar diagnóstico gratuito →</a>',
+  'plans.help': '¿Dudas sobre cuál elegir? <a href="https://yvenglish.github.io/yv_novo_aluno_form/" target="_blank" rel="noopener">Quiero una conversación gratuita →</a>',
 
   'feat.1': 'Clases particulares en vivo',
   'feat.2': 'Materiales personalizados',
@@ -176,21 +176,21 @@ const ES = {
   'faq.1a': 'Sí. Las clases parten de tu nivel actual — los planes Foundation (inglés) y Esencial (español), por ejemplo, están pensados para quien está empezando.',
   'faq.2q': '¿Las clases son online?',
   'faq.2a': 'Sí. Son clases particulares en vivo y online, así que estudias desde donde estés. El material y las clases grabadas quedan en el Hub del Alumno, en el celular o en la computadora.',
-  'faq.3q': '¿Cómo funciona el diagnóstico gratuito?',
+  'faq.3q': '¿Cómo funciona la conversación inicial gratuita?',
   'faq.3a': 'Es un encuentro online y sin compromiso para entender tu nivel, tu rutina y tu objetivo. Al final sabes qué camino tiene más sentido — y solo entonces decides si quieres empezar.',
   'faq.4q': '¿En cuánto tiempo voy a poder hablar?',
   'faq.4a': 'Depende de tu punto de partida, de la frecuencia de las clases y de tu práctica entre ellas. No prometo fluidez en 30 días — prometo método, acompañamiento y un plan realista para tu objetivo.',
   'faq.5q': '¿Qué plan debo elegir?',
-  'faq.5a': 'Si estás empezando, el Foundation (inglés) o el Esencial (español). Si quieres avanzar con constancia, el Fluency o el Fluidez. Si tienes prisa o un objetivo cercano — entrevista, viaje, mudanza —, el Performance (inglés). En el diagnóstico decidimos juntos.',
+  'faq.5a': 'Si estás empezando, el Foundation (inglés) o el Esencial (español). Si quieres avanzar con constancia, el Fluency o el Fluidez. Si tienes prisa o un objetivo cercano — entrevista, viaje, mudanza —, el Performance (inglés). En la conversación inicial gratuita decidimos juntos.',
   'faq.6q': '¿Puedo estudiar inglés y español?',
-  'faq.6a': 'Sí. En el diagnóstico gratuito vemos tu rutina y armamos la mejor forma de encajar los dos idiomas.',
+  'faq.6a': 'Sí. En la conversación inicial gratuita vemos tu rutina y armamos la mejor forma de encajar los dos idiomas.',
   'faq.7q': '¿Recibo certificado?',
   'faq.7a': 'Sí. Al completar cada módulo, recibes un certificado de conclusión emitido por YV English.',
 
   'final.label': 'Próximo paso',
   'final.title': 'Dentro de seis meses, vas a agradecer <em>haber empezado hoy.</em>',
-  'final.sub': 'Agenda tu diagnóstico gratuito: descubres tu nivel, entiendes el camino hacia tu objetivo y sales con claridad — aunque decidas no empezar ahora.',
-  'final.cta': 'Agendar diagnóstico gratuito',
+  'final.sub': 'Solicita una conversación inicial gratuita: descubres tu nivel, entiendes el camino hacia tu objetivo y sales con claridad — aunque decidas no empezar ahora.',
+  'final.cta': 'Quiero una conversación gratuita',
   'final.cta2': 'Resolver dudas por WhatsApp',
 
   'footer.tag': 'La fluidez no es un don, es método y acompañamiento.',
@@ -199,7 +199,7 @@ const ES = {
   'footer.contact': 'Contacto',
   'footer.rights': '© 2026 YV English. Todos los derechos reservados.',
 
-  'sticky.cta': 'Agendar diagnóstico gratuito',
+  'sticky.cta': 'Quiero una conversación gratuita',
 };
 
 /* Mensagens de WhatsApp */
