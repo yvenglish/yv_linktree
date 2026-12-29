@@ -180,3 +180,7 @@ h1 em,h2 em{color:var(--orange)}
 .plan-main{background:#fff9f2;color:#21143f;border:0;border-top:5px solid #d5754e;box-shadow:none}
 .plan[data-plan="performance"]{background:#29194b;border-color:#ffffff20}
 .lang-en{background:#29194b;border-top:3px solid #3c898a;box-shadow:none}
+
+/* Small color refinements requested for the course indicators. */
+.enrollment-spanish .enrollment-individual .format-mark{color:#351526}
+.enrollment-group .course-measures dd{color:#fff}
