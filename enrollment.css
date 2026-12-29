@@ -153,3 +153,30 @@ h1 em,h2 em{color:var(--orange)}
 .hub-text-only .checks.big li:before{top:12px}
 @media(min-width:921px){.hub-text-only{grid-template-columns:1.05fr .95fr;gap:64px}.hub-text-only .checks.big{padding-top:10px}}
 
+
+/* Restore the approved pre-glass card palette; retain glass in navigation and hero overlays. */
+.enrollment-card{box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.enrollment-group{background:#29194b;color:#fff9f2;border:0;border-top:4px solid var(--orange-2);border-radius:6px 36px 6px 6px;box-shadow:none}
+.enrollment-group:before{background:radial-gradient(ellipse at 100% 65%,#3c898a1a,transparent 50%)}
+.enrollment-group h4 em{color:#9acbc7}
+.enrollment-duo{background:#29194b;color:#fff9f2;border:1px solid #3c898a70;border-radius:6px 6px 36px 6px;box-shadow:none}
+.enrollment-duo h4 em,.enrollment-duo .enrollment-type{color:#9acbc7}
+.enrollment-duo>p{color:#ded5e9}
+.enrollment-individual{background:#eae4f1;color:#21143f;border:1px solid #21143f13;border-radius:6px;box-shadow:none}
+.enrollment-individual h4 em{color:#5d4380}
+.enrollment-individual>p,.enrollment-individual .enrollment-type{color:#5e4d78}
+.enrollment-card:not(.enrollment-group):before{background:none}
+.course-bottom{background:#fff9f2;color:#21143f;border:1px solid #21143f26;border-top:0;box-shadow:none}
+.course-bottom .btn{background:#29194b;color:#fff9f2;border-color:#b6b6d45c;box-shadow:none}
+.enrollment-spanish .enrollment-duo{background:#351526;color:#fff7ed;border-color:#d9674538}
+.enrollment-spanish .enrollment-duo h4 em{color:#efa37a}
+.enrollment-spanish .enrollment-duo>p,.enrollment-spanish .enrollment-duo .enrollment-type{color:#dfc9c3}
+.enrollment-spanish .enrollment-individual{background:#efdfd2;color:#351526;border-color:#d9674520}
+.enrollment-spanish .enrollment-individual h4 em{color:#ad4c2a}
+.enrollment-spanish .enrollment-individual>p,.enrollment-spanish .enrollment-individual .enrollment-type{color:#744b49}
+.enrollment-hub{background:#f4f0f5;color:#21143f;border:1px solid #21143f12;border-left:4px solid #3c898a;border-radius:6px;box-shadow:none}
+.quote-accent{background:#29194b;border:0;border-left:3px solid #3c898a;border-radius:2px 28px 2px 2px;box-shadow:none}
+.plan{background:#ffffff04;border:1px solid #ffffff24;border-radius:6px;box-shadow:none}
+.plan-main{background:#fff9f2;color:#21143f;border:0;border-top:5px solid #d5754e;box-shadow:none}
+.plan[data-plan="performance"]{background:#29194b;border-color:#ffffff20}
+.lang-en{background:#29194b;border-top:3px solid #3c898a;box-shadow:none}
