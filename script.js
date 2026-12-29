@@ -10,7 +10,37 @@ const WHATSAPP = '5521965126480';
 
 /* ---------- Traduções (o português fica no próprio HTML) ---------- */
 const ES = {
-  'meta.title': 'Clases particulares de inglés y español online | YV English',
+  "enroll.nav": "Matrículas abiertas",
+  "enroll.pill": "Matrículas abiertas · Inglés y español ↗",
+  "enroll.label": "Matrículas abiertas",
+  "enroll.title": "Un nuevo idioma.<br><em>Nuevas posibilidades.</em>",
+  "enroll.sub": "Elige cómo aprender. Clases online y en vivo, con acompañamiento cercano.",
+  "enroll.group.type": "Grupos reducidos · Principiantes",
+  "enroll.group.text": "Empieza desde cero y construye tu base en inglés, con conversación y gramática en contexto.",
+  "enroll.group.size": "Hasta <strong>5 alumnos</strong> por grupo",
+  "enroll.group.duration": "Curso de <strong>3 meses</strong>",
+  "enroll.group.frequency": "1 encuentro semanal",
+  "enroll.group.price": "por alumno/mes",
+  "enroll.group.cta": "Quiero unirme al grupo →",
+  "enroll.duo.type": "Clases en pareja",
+  "enroll.individual.type": "Clases particulares",
+  "enroll.continuous": "Sin duración fija",
+  "enroll.duo.text": "Aprende en pareja, comparte la práctica y avanza con acompañamiento personalizado.",
+  "enroll.individual.text": "Un recorrido solo tuyo, adaptado a tu nivel, tus objetivos y tu rutina.",
+  "enroll.duo.cta": "Conocer los planes Duo →",
+  "enroll.individual.cta": "Conocer los planes individuales →",
+  "enroll.es.duo": "Aprende español en pareja, con interacción y práctica en situaciones reales.",
+  "enroll.es.individual": "Clases de español para tu momento, con un recorrido personalizado.",
+  "enroll.es.duo.cta": "Quiero español en pareja →",
+  "enroll.es.individual.cta": "Conocer los planes de español →",
+  "enroll.hub.title": "YV Hub incluido en todos los planes",
+  "enroll.hub.text": "Inglés y español. Individual, Duo y grupos: acceso a la plataforma para seguir practicando entre clases.",
+  "rates.individual": "Individual",
+  "rates.month": "al mes",
+  "rates.person": "por persona/mes",
+  "feat.live": "Clases online y en vivo",
+
+  'meta.title': "Clases de inglés y español online | YV English",
   'meta.desc': 'Aprende inglés o español con clases particulares online y en vivo con Yasmin. Estudia con un plan adaptado a tu objetivo. Solicita una conversación inicial gratuita.',
 
   'nav.langs': 'Idiomas',
@@ -21,7 +51,7 @@ const ES = {
   'nav.cta': 'Quiero una conversación gratuita',
   'footer.whatsapp': 'Resolver dudas por WhatsApp',
 
-  'hero.title': 'Clases particulares de inglés y español online',
+  'hero.title': "Clases de inglés y español online",
   'hero.sub': 'Soy Yasmin. Doy clases en vivo a tu ritmo y sigo tu progreso entre clases.',
   'hero.cta': 'Quiero una conversación gratuita',
   'hero.cta2': 'Ver planes',
@@ -29,7 +59,7 @@ const ES = {
   'common.student': 'alumna',
 
   'strip.1t': '100% en vivo',
-  'strip.1': 'Clases particulares, solo tú y la profesora',
+  'strip.1': "Individual, en pareja o en grupo reducido",
   'strip.2t': 'A tu medida',
   'strip.2': 'Contenido pensado para tu objetivo',
   'strip.3t': 'Hub del Alumno',
@@ -117,7 +147,7 @@ const ES = {
 
   'plans.label': 'Planes',
   'plans.title': 'Elige tu <em>ritmo.</em>',
-  'plans.sub': 'Todos los planes incluyen clases particulares en vivo, acompañamiento y acceso al Hub del Alumno YV. Lo que cambia es la intensidad.',
+  'plans.sub': "Todos los planes incluyen clases en vivo, acompañamiento y acceso a la plataforma YV Hub. Elige la modalidad y el ritmo que van contigo.",
   'plans.tab.en': 'Inglés',
   'plans.tab.es': 'Español',
   'plans.scarcity': '📅 <strong>Agenda limitada:</strong> al ser clases particulares, los horarios se llenan por orden de inscripción.',
@@ -135,13 +165,13 @@ const ES = {
   'plans.intensive': 'Intensivo',
   'plans.best': 'Avance más rápido',
   'plans.foundation.for': 'Para quien está empezando y quiere aprender con ligereza y constancia.',
-  'plans.foundation.freq': '1 hora por semana',
+  'plans.foundation.freq': "1 encuentro semanal",
   'plans.foundation.cta': 'Quiero el Foundation',
   'plans.fluency.for': 'Para quien quiere avanzar con constancia y volver el idioma algo natural.',
-  'plans.fluency.freq': '2 horas por semana',
+  'plans.fluency.freq': "2 encuentros semanales",
   'plans.fluency.cta': 'Quiero el Fluency',
   'plans.performance.for': 'Para quien tiene prisa o un objetivo cercano y quiere hacer del idioma una ventaja.',
-  'plans.performance.freq': '3 horas por semana',
+  'plans.performance.freq': "Más de 3 encuentros semanales",
   'plans.performance.cta': 'Quiero el Performance',
   'plans.es1.for': 'Para empezar el español con ligereza, a tu ritmo.',
   'plans.es1.freq': '1 clase por semana',
@@ -402,3 +432,4 @@ document.addEventListener('DOMContentLoaded', () => {
     items.forEach((el) => io.observe(el));
   }
 });
+
