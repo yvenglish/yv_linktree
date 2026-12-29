@@ -83,7 +83,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=11" />
   <link rel="stylesheet" href="daily.css?v=3" />
-  <link rel="stylesheet" href="enrollment.css?v=2027-3" />
+  <link rel="stylesheet" href="enrollment.css?v=2027-4" />
   <style>
     #yv-privacy{margin-top:18px;background:var(--paper);color:var(--ink);padding:14px;border-radius:18px;border:1px solid var(--line);max-width:510px;text-align:left}
     #yv-privacy strong{font:700 15px/1.2 Inter,sans-serif;color:var(--purple)}
@@ -587,22 +587,19 @@
 
     <!-- HUB -->
     <section class="section hub">
-      <div class="container hub-grid">
+      <div class="container hub-grid hub-text-only">
         <div>
           <span class="label" data-i18n="hub.label">Hub do Aluno YV</span>
           <h2 data-i18n="hub.title">A aula acaba. <em>Seu progresso, não.</em></h2>
           <p class="lead" data-i18n="hub.sub">Entre uma aula e outra, tudo o que você precisa fica organizado em um só lugar — no celular ou no computador.</p>
+          <a class="btn btn-light daily-link" href="#experimente-um-daily" data-i18n="hub.daily">Experimentar um Daily</a>
+        </div>
           <ul class="checks big">
             <li data-i18n="hub.1"><strong>Aulas gravadas e material por semana</strong> para rever quando quiser.</li>
             <li data-i18n="hub.2"><strong>Smart Review:</strong> flashcards com repetição espaçada para não esquecer.</li>
             <li data-i18n="hub.3"><strong>Conteúdos reais</strong> adaptados ao seu nível, como o The Fluency Times.</li>
             <li data-i18n="hub.4"><strong>Certificado</strong> emitido pela YV a cada módulo concluído.</li>
           </ul>
-          <a class="btn btn-light daily-link" href="#experimente-um-daily" data-i18n="hub.daily">Experimentar um Daily</a>
-        </div>
-        <div class="hub-visual">
-          <img src="assets/mockuptransparente.webp" width="1080" height="1350" alt="Hub do Aluno YV no celular e no computador" loading="lazy" />
-        </div>
       </div>
       <section class="container yv-sample" aria-labelledby="daily-title" id="experimente-um-daily" data-yv-daily>
         <div class="yv-sample-card">
@@ -875,5 +872,6 @@
   </script>
 </body>
 </html>
+
 
 
