@@ -184,3 +184,10 @@ h1 em,h2 em{color:var(--orange)}
 /* Small color refinements requested for the course indicators. */
 .enrollment-spanish .enrollment-individual .format-mark{color:#351526}
 .enrollment-group .course-measures dd{color:#fff}
+
+/* Consolidated indicator colors: both enrollment labels, English purple and Spanish plum 1:1, white Essential figures. */
+.enrollment .enrollment-duo > .enrollment-type{color:var(--orange-2)}
+.enrollment .enrollment-individual > .enrollment-type{color:var(--orange)}
+.enrollment-english .enrollment-individual .format-mark{color:var(--purple)}
+.enrollment-spanish .enrollment-individual .format-mark{color:#351526}
+.enrollment-group .course-measures dd{color:#fff}
