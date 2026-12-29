@@ -83,9 +83,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=11" />
   <link rel="stylesheet" href="daily.css?v=3" />
-  <link rel="stylesheet" href="enrollment.css?v=2027-1" />
+  <link rel="stylesheet" href="enrollment.css?v=2027-2" />
   <style>
-    .hero h1.hero-offer { font-size: clamp(2rem, 4.5vw, 4.15rem); margin-bottom: 14px; line-height: 1.05; text-wrap: balance; }
     #yv-privacy{margin-top:18px;background:var(--paper);color:var(--ink);padding:14px;border-radius:18px;border:1px solid var(--line);max-width:510px;text-align:left}
     #yv-privacy strong{font:700 15px/1.2 Inter,sans-serif;color:var(--purple)}
     #yv-privacy strong:before{content:"";display:inline-block;width:10px;height:10px;background:var(--orange);border-radius:50%;margin-right:9px}
@@ -152,13 +151,14 @@
           </span>
         </a>
         <a class="enrollment-pill" href="#matriculas" data-i18n="enroll.pill">Matrículas abertas · Inglês e espanhol ↗</a>
-        <h1 class="hero-offer" data-i18n="hero.title">Aulas de inglês e espanhol online</h1>
-        <p class="hero-sub" data-i18n="hero.sub">Sou a Yasmin. Dou aulas ao vivo no seu ritmo e acompanho seu progresso entre as aulas.</p>
+        <p class="hero-kicker">YV · Language Academy &amp; Method</p>
+        <h1 class="hero-offer" data-i18n="hero.title">Inglês e espanhol.<br>Da compreensão<br><em>à conversa.</em></h1>
+        <p class="hero-sub" data-i18n="hero.sub">Com a Yasmin, você entende a lógica do idioma e pratica com o que faz parte da sua vida.</p>
 
         <div class="hero-ctas">
           <a class="btn btn-primary btn-lg" href="https://yvenglish.github.io/yv_novo_aluno_form/" target="_blank" rel="noopener" data-i18n="hero.cta" data-yv-contact-position="hero">Quero uma conversa gratuita</a>
           <div class="cta-bf">
-            <a class="btn btn-ghost btn-lg btn-bf" href="#planos">
+            <a class="btn btn-ghost btn-lg btn-bf" href="#matriculas">
               <span class="btn-bf-tag bf-only only-mobile">Black Friday</span>
               <span data-i18n="hero.cta2">Ver planos</span>
             </a>
@@ -180,6 +180,7 @@
       </div>
 
       <div class="hero-visual">
+        <img class="hero-seal" src="assets/logobranca.webp" width="120" height="120" alt="" aria-hidden="true" />
         <div class="hero-photo">
           <img src="assets/identidade.webp" srcset="assets/identidade-1024.webp 1024w, assets/identidade.webp 1537w" sizes="(max-width: 640px) calc((100vw - 48px) * 1.88), (max-width: 920px) 797px, 954px" width="1537" height="1023" fetchpriority="high" alt="Yasmin Vizeu, professora de inglês e espanhol" />
         </div>
@@ -200,70 +201,80 @@
     </div>
   </header>
 
+  <div class="method-ribbon" aria-hidden="true"><span>entender.</span><b>↗</b><span>aplicar.</span><b>↗</b><span>revisar.</span><b>✳</b><span>YV Method</span></div>
+
   <main>
 
     <!-- MATRÍCULAS ABERTAS -->
     <section class="section enrollment" id="matriculas" aria-labelledby="enrollment-title">
       <div class="container">
-        <div class="head center">
-          <span class="label" data-i18n="enroll.label">Matrículas abertas</span>
-          <h2 id="enrollment-title" data-i18n="enroll.title">Um novo idioma.<br><em>Novas possibilidades.</em></h2>
-          <p data-i18n="enroll.sub">Escolha como aprender. Aulas online e ao vivo, com acompanhamento próximo.</p>
+        <div class="head enrollment-head">
+          <div><span class="label" data-i18n="enroll.label">Matrículas abertas</span>
+          <h2 id="enrollment-title" data-i18n="enroll.title">Seu idioma.<br><em>Do seu jeito.</em></h2></div>
+          <p data-i18n="enroll.sub">Uma turma pequena, uma dupla ou uma aula só sua. Encontre o formato que cabe na sua vida.</p>
         </div>
         <div class="enrollment-language">
-          <h3>English</h3><span>From understanding to speaking.</span>
+          <h3>English<span aria-hidden="true">.</span></h3><span>From understanding to speaking.</span>
         </div>
         <div class="enrollment-grid enrollment-english">
           <article class="enrollment-card enrollment-group">
-            <span class="enrollment-type" data-i18n="enroll.group.type">Turmas reduzidas · Iniciantes</span>
-            <h4>Essential English</h4>
-            <p data-i18n="enroll.group.text">Comece do zero e construa sua base em inglês, com conversação e gramática em contexto.</p>
-            <ul class="enrollment-facts">
-              <li data-i18n="enroll.group.size">Até <strong>5 alunos</strong> por turma</li>
-              <li data-i18n="enroll.group.duration">Curso de <strong>3 meses</strong></li>
-              <li data-i18n="enroll.group.frequency">1 encontro semanal</li>
-            </ul>
-            <div class="enrollment-price"><strong>R$ 155</strong><span data-i18n="enroll.group.price">por aluno/mês</span></div>
-            <a class="btn btn-light" href="https://yvenglish.github.io/yv_novo_aluno_form/" target="_blank" rel="noopener" data-yv-contact-position="enrollment_group" data-i18n="enroll.group.cta">Quero entrar para a turma →</a>
+            <div class="course-topline"><span class="enrollment-type" data-i18n="enroll.group.type">Turmas reduzidas · Iniciantes</span><span class="course-open" data-i18n="enroll.open">Inscrições abertas ↗</span></div>
+            <h4>Essential <em>English.</em></h4>
+            <p class="course-intro" data-i18n="enroll.group.intro">O primeiro passo tem companhia.</p>
+            <p data-i18n="enroll.group.text">Construa sua base em inglês com conversação, gramática em contexto e espaço para participar de verdade.</p>
+            <dl class="course-measures">
+              <div><dt data-i18n="enroll.measure.months">meses de curso</dt><dd>03</dd></div>
+              <div><dt data-i18n="enroll.measure.students">alunos, no máximo</dt><dd>05</dd></div>
+              <div><dt data-i18n="enroll.measure.week">encontro semanal</dt><dd>01</dd></div>
+            </dl>
+            <div class="course-bottom">
+              <div class="enrollment-price"><strong>R$ 155</strong><span data-i18n="enroll.group.price">por aluno/mês</span></div>
+              <a class="btn btn-light" href="https://yvenglish.github.io/yv_novo_aluno_form/" target="_blank" rel="noopener" data-yv-contact-position="enrollment_group" data-i18n="enroll.group.cta">Quero entrar para a turma ↗</a>
+            </div>
           </article>
-          <article class="enrollment-card">
+          <article class="enrollment-card enrollment-duo">
+            <div class="format-mark" aria-hidden="true"><span>2</span><i>+</i></div>
             <span class="enrollment-type" data-i18n="enroll.duo.type">Aulas em dupla</span>
-            <h4>English Duo</h4>
-            <p data-i18n="enroll.duo.text">Aprenda em dupla, compartilhe a prática e evolua com acompanhamento personalizado.</p>
-            <span class="enrollment-continuous" data-i18n="enroll.continuous">Sem duração fixa</span>
-            <a class="btn btn-outline-light" href="#planos" data-pick-lang="en" data-i18n="enroll.duo.cta">Conhecer os planos Duo →</a>
+            <h4>English <em>Duo.</em></h4>
+            <p data-i18n="enroll.duo.text">Duas pessoas, um objetivo em comum. Pratique, troque e avance com alguém ao seu lado.</p>
+            <div class="format-bottom"><span class="enrollment-continuous" data-i18n="enroll.continuous">Aprendizado contínuo</span>
+            <a class="enrollment-link" href="#planos" data-pick-lang="en" data-i18n="enroll.duo.cta">Explorar o Duo ↗</a></div>
           </article>
-          <article class="enrollment-card">
+          <article class="enrollment-card enrollment-individual">
+            <div class="format-mark" aria-hidden="true"><span>1:1</span></div>
             <span class="enrollment-type" data-i18n="enroll.individual.type">Aulas particulares</span>
-            <h4>English Individual</h4>
-            <p data-i18n="enroll.individual.text">Um percurso só seu, adaptado ao seu nível, aos seus objetivos e à sua rotina.</p>
-            <span class="enrollment-continuous" data-i18n="enroll.continuous">Sem duração fixa</span>
-            <a class="btn btn-outline-light" href="#planos" data-pick-lang="en" data-i18n="enroll.individual.cta">Conhecer os planos individuais →</a>
+            <h4>English <em>Individual.</em></h4>
+            <p data-i18n="enroll.individual.text">Seu trabalho, suas viagens, seus desafios. O conteúdo acompanha o seu nível e os seus objetivos.</p>
+            <div class="format-bottom"><span class="enrollment-continuous" data-i18n="enroll.continuous">Aprendizado contínuo</span>
+            <a class="enrollment-link" href="#planos" data-pick-lang="en" data-i18n="enroll.individual.cta">Explorar o Individual ↗</a></div>
           </article>
         </div>
         <div class="enrollment-language enrollment-language-es">
-          <h3>Español</h3><span>De comprender a hablar.</span>
+          <h3>Español<span aria-hidden="true">.</span></h3><span>De comprender a hablar.</span>
         </div>
         <div class="enrollment-grid enrollment-spanish">
-          <article class="enrollment-card">
+          <article class="enrollment-card enrollment-duo">
+            <div class="format-mark" aria-hidden="true"><span>2</span><i>+</i></div>
             <span class="enrollment-type" data-i18n="enroll.duo.type">Aulas em dupla</span>
-            <h4>Español Duo</h4>
-            <p data-i18n="enroll.es.duo">Aprenda espanhol em dupla, com interação e prática em situações reais.</p>
-            <span class="enrollment-continuous" data-i18n="enroll.continuous">Sem duração fixa</span>
-            <a class="btn btn-outline-light" href="https://yvenglish.github.io/yv_novo_aluno_form/" target="_blank" rel="noopener" data-yv-contact-position="enrollment_spanish_duo" data-i18n="enroll.es.duo.cta">Quero espanhol em dupla →</a>
+            <h4>Español <em>Duo.</em></h4>
+            <p data-i18n="enroll.es.duo">Uma conversa puxa a outra. Aprenda espanhol em dupla, com prática e acompanhamento próximo.</p>
+            <div class="format-bottom"><span class="enrollment-continuous" data-i18n="enroll.continuous">Aprendizado contínuo</span>
+            <a class="enrollment-link" href="https://yvenglish.github.io/yv_novo_aluno_form/" target="_blank" rel="noopener" data-yv-contact-position="enrollment_spanish_duo" data-i18n="enroll.es.duo.cta">Quero espanhol em dupla ↗</a></div>
           </article>
-          <article class="enrollment-card">
+          <article class="enrollment-card enrollment-individual">
+            <div class="format-mark" aria-hidden="true"><span>1:1</span></div>
             <span class="enrollment-type" data-i18n="enroll.individual.type">Aulas particulares</span>
-            <h4>Español Individual</h4>
-            <p data-i18n="enroll.es.individual">Aulas de espanhol feitas para o seu momento, com um percurso personalizado.</p>
-            <span class="enrollment-continuous" data-i18n="enroll.continuous">Sem duração fixa</span>
-            <a class="btn btn-outline-light" href="#planos" data-pick-lang="es" data-i18n="enroll.es.individual.cta">Conhecer os planos de espanhol →</a>
+            <h4>Español <em>Individual.</em></h4>
+            <p data-i18n="enroll.es.individual">Do seu primeiro “hola” às conversas da sua rotina. Espanhol com atenção ao que você precisa.</p>
+            <div class="format-bottom"><span class="enrollment-continuous" data-i18n="enroll.continuous">Aprendizado contínuo</span>
+            <a class="enrollment-link" href="#planos" data-pick-lang="es" data-i18n="enroll.es.individual.cta">Explorar o Individual ↗</a></div>
           </article>
         </div>
         <div class="enrollment-hub">
           <span class="enrollment-hub-icon" aria-hidden="true">↗</span>
-          <div><strong data-i18n="enroll.hub.title">YV Hub incluído em todos os planos</strong>
-          <p data-i18n="enroll.hub.text">Inglês e espanhol. Individual, Duo e turmas: acesso à plataforma para continuar praticando entre as aulas.</p></div>
+          <div><strong data-i18n="enroll.hub.title">A aula termina. A prática continua no YV Hub.</strong>
+          <p data-i18n="enroll.hub.text">Acesso à plataforma incluído em todos os planos, de inglês e espanhol.</p></div>
+          <a href="#experimente-um-daily" data-i18n="enroll.hub.cta">Experimente ↗</a>
         </div>
       </div>
     </section>
@@ -294,7 +305,7 @@
       <div class="container">
         <div class="head center">
           <span class="label" data-i18n="proof.label">Resultados reais</span>
-          <h2 data-i18n="proof.title">Quem já destravou, <em>conta.</em></h2>
+          <h2 data-i18n="proof.title">Palavras de quem <em>aprende.</em></h2>
         </div>
         <div class="proof-grid">
           <article class="quote">
@@ -306,12 +317,20 @@
             <footer><span class="avatar">J</span><div><strong>Junior Silva</strong><span>Plano Fluency</span></div></footer>
           </article>
           <article class="quote">
-            <p>“O conteúdo é apresentado de forma tão conectada à minha realidade que fica difícil de esquecer. O método aplicado sobre a vivência prática facilitou muito a absorção do conhecimento. 👏”</p>
+            <p>“Claro, essa foi a melhor metodologia de ensino de inglês que já participei até hoje. O conteúdo é apresentado de forma tão conectada à minha realidade que fica difícil de esquecer o que aprendi nas aulas. O método ser aplicado sobre a vivência prática facilitou muito a absorção do conhecimento. Agradeço muito e estou ansioso pela próxima aula 😁”</p>
             <footer><span class="avatar">V</span><div><strong>Vitor Gomes</strong><span>Plano Foundation</span></div></footer>
           </article>
           <article class="quote quote-accent">
             <p>“Você me fez gostar de inglês, amiga. É um milagre, certeza. 😂✨”</p>
             <footer><span class="avatar">E</span><div><strong>Evellyn Torres</strong><span>Plano Foundation</span></div></footer>
+          </article>
+          <article class="quote quote-comfort">
+            <p>“Eu adoro o jeito que você ensina e deixa a gente à vontade e leve, <em>nunca me senti tão confortável e capaz</em>, não vejo a hora de poder voltar pelo menos uma vez na semana.”</p>
+            <footer><span class="review-monogram" aria-hidden="true">↗</span><div><strong data-i18n="proof.anonymous">Estudante YV</strong><span data-i18n="proof.letters">Feedback de fim de ano</span></div></footer>
+          </article>
+          <article class="quote quote-spanish">
+            <p>“Gosto quando você deixa a aula leve, mesmo sabendo que vou falar ‘lá ele’. Eu não mudaria nada na sua aula, você é muito boa no que faz. Sou muito grato por conhecer você. Quando crescer, quero ser igual você! <em>Obg por me ajudar a realizar um objetivo.</em>”</p>
+            <footer><span class="review-monogram" aria-hidden="true">↗</span><div><strong data-i18n="proof.spanish.student">Aluno de espanhol</strong><span data-i18n="proof.letters">Feedback de fim de ano</span></div></footer>
           </article>
         </div>
         <div class="center-cta">
@@ -702,6 +721,7 @@
 
   <!-- FOOTER -->
   <footer class="footer">
+    <div class="container footer-statement" aria-hidden="true">From understanding<br><em>to speaking.</em><span>↗</span></div>
     <div class="container footer-grid">
       <div>
         <img src="assets/logobranca.webp" alt="Logo oficial YV English" class="footer-logo" />
@@ -740,7 +760,7 @@
     <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
   </a>
 
-  <script src="script.js?v=2027-1"></script>
+  <script src="script.js?v=2027-2"></script>
   <script src="daily.js?v=2"></script>
 
   <script>
