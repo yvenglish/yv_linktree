@@ -33,22 +33,45 @@
         "url": "https://yvenglish.com/",
         "logo": "https://yvenglish.com/assets/logo-circular.png",
         "description": "Aulas particulares de inglês e espanhol, ao vivo e online, com método próprio e acompanhamento contínuo.",
-        "founder": { "@type": "Person", "name": "Yasmin Vizeu" },
-        "sameAs": ["https://instagram.com/yvenglish"]
+        "founder": {
+          "@type": "Person",
+          "name": "Yasmin Vizeu"
+        },
+        "sameAs": [
+          "https://instagram.com/yvenglish"
+        ],
+        "@id": "https://yvenglish.com/#organization"
       },
       {
         "@type": "Service",
         "serviceType": "Aulas Particulares de Inglês",
-        "provider": { "@type": "EducationalOrganization", "name": "YV English" },
+        "provider": {
+          "@id": "https://yvenglish.com/#organization"
+        },
         "areaServed": "BR",
-        "availableLanguage": ["Portuguese", "Spanish"]
+        "availableChannel": {
+          "@id": "https://yvenglish.com/#online"
+        }
       },
       {
         "@type": "Service",
         "serviceType": "Aulas Particulares de Espanhol",
-        "provider": { "@type": "EducationalOrganization", "name": "YV English" },
+        "provider": {
+          "@id": "https://yvenglish.com/#organization"
+        },
         "areaServed": "BR",
-        "availableLanguage": ["Portuguese", "Spanish"]
+        "availableChannel": {
+          "@id": "https://yvenglish.com/#online"
+        }
+      },
+      {
+        "@type": "ServiceChannel",
+        "@id": "https://yvenglish.com/#online",
+        "serviceUrl": "https://yvenglish.com/",
+        "availableLanguage": [
+          "pt-BR",
+          "es"
+        ]
       }
     ]
   }
