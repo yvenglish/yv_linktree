@@ -58,6 +58,22 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=10" />
   <link rel="stylesheet" href="daily.css?v=3" />
+  <style>
+    #yv-privacy{position:fixed;z-index:99;bottom:20px;left:20px;width:min(410px,calc(100% - 40px));max-height:66vh;overflow:auto;background:var(--paper);color:var(--ink);padding:21px;border-radius:22px;border:1px solid var(--line);box-shadow:0 12px 50px #14042833}
+    #yv-privacy strong{font:700 22px/1.2 'Playfair Display',serif;color:var(--purple)}
+    #yv-privacy strong:before{content:"";display:inline-block;width:10px;height:10px;background:var(--orange);border-radius:50%;margin-right:9px}
+    #yv-privacy p{font:400 14px/1.5 Inter,sans-serif;margin:10px 0 16px}
+    #yv-privacy div{display:flex;gap:10px}
+    #yv-privacy button{cursor:pointer;flex:1;background:var(--purple-2);color:var(--cream);border:0;border-radius:26px;min-height:44px;font:600 14px Inter,sans-serif}
+    #yv-privacy button:hover{background:var(--purple-3)}
+    #yv-privacy button:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+    #yv-review{cursor:pointer;background:none;border:0;padding:10px 0;color:var(--lavender-soft);text-decoration:underline;font:500 14px Inter,sans-serif;min-height:44px}
+    @media(max-width:640px){
+      #yv-privacy{bottom:calc(12px + env(safe-area-inset-bottom));left:12px;width:calc(100% - 24px);padding:16px}
+      body.sticky-on #yv-privacy{bottom:calc(82px + env(safe-area-inset-bottom));max-height:55vh}
+      body:has(#yv-privacy:not([hidden])) .wa-float{visibility:hidden}
+    }
+  </style>
 </head>
 <body>
 
@@ -625,6 +641,7 @@
       </div>
     </div>
     <div class="container footer-bottom">
+      <button type="button" id="yv-review" aria-controls="yv-privacy">Preferências de cookies</button>
       <p data-i18n="footer.rights">© 2026 YV English. Todos os direitos reservados.</p>
     </div>
   </footer>
@@ -639,5 +656,91 @@
 
   <script src="script.js?v=12"></script>
   <script src="daily.js"></script>
+  <aside hidden id="yv-privacy" aria-labelledby="yv-head" aria-describedby="yv-description" lang="pt-BR">
+    <strong id="yv-head"></strong>
+    <p id="yv-description"></p>
+    <div>
+      <button type="button" id="yv-no"></button>
+      <button type="button" id="yv-yes"></button>
+    </div>
+  </aside>
+  <script>
+  (() => {
+    const byId = id => document.getElementById('yv-' + id);
+    const card = byId('privacy'), review = byId('review');
+    function translate() {
+      const es = document.documentElement.lang.startsWith('es');
+      card.lang = es ? 'es' : 'pt-BR';
+      byId('head').textContent = es ? 'Tu privacidad' : 'Sua privacidade';
+      byId('description').textContent = es
+        ? 'Con tu permiso, usamos cookies de Google Analytics para saber cómo se usa el sitio. Puedes cambiar tu elección en «Preferencias de cookies» al pie de la página.'
+        : 'Com sua permissão, usamos cookies do Google Analytics para entender como o site é usado. Você pode mudar sua escolha em “Preferências de cookies” no rodapé.';
+      byId('no').textContent = es ? 'Rechazar' : 'Recusar';
+      byId('yes').textContent = es ? 'Aceptar' : 'Aceitar';
+      review.textContent = es ? 'Preferencias de cookies' : 'Preferências de cookies';
+    }
+    translate();
+    new MutationObserver(translate).observe(document.documentElement, {attributes:true,attributeFilter:['lang']});
+    const key = 'yv-analytics-v1';
+    let loaded = false;
+    function read() {
+      try { return localStorage.getItem(key); } catch { return null; }
+    }
+    function enable() {
+      if (loaded) return;
+      loaded = true;
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ window.dataLayer.push(arguments); }
+      gtag('consent','default',{
+        analytics_storage:'granted', ad_storage:'denied',
+        ad_user_data:'denied', ad_personalization:'denied'
+      });
+      if (new URLSearchParams(location.search).get('yv_debug') === '1') gtag('set','debug_mode',true);
+      window.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-53RFJ4XX';
+      document.head.appendChild(script);
+    }
+    function clearAnalytics() {
+      window['ga-disable-G-JWXTRFXQHV'] = true;
+      try {
+        for (const pair of document.cookie.split(';')) {
+          const name = pair.split('=')[0].trim();
+          if (!/^_ga(?:_|$)/.test(name)) continue;
+          for (const scope of ['', '; Domain=yvenglish.com']) {
+            document.cookie = name + '=; Max-Age=0; Path=/; Secure; SameSite=Lax' + scope;
+          }
+        }
+      } catch {}
+      if (loaded) location.reload();
+    }
+    function apply(choice) {
+      card.hidden = choice === 'yes' || choice === 'no';
+      if (choice === 'yes') {
+        window['ga-disable-G-JWXTRFXQHV'] = false;
+        enable();
+      } else clearAnalytics();
+    }
+    let reviewing = false;
+    review.onclick = () => {
+      reviewing = true;
+      card.hidden = false;
+      byId('no').focus();
+    };
+    for (const value of ['yes','no']) {
+      byId(value).onclick = () => {
+        try { localStorage.setItem(key,value); } catch {}
+        apply(value);
+        if (reviewing) review.focus();
+      };
+    }
+    window.addEventListener('storage', e => {
+      if (e.key === key || e.key === null) apply(read());
+    });
+    window.addEventListener('pageshow', e => { if (e.persisted) apply(read()); });
+    apply(read());
+  })();
+  </script>
 </body>
 </html>
