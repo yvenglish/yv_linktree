@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <title>Aulas particulares de inglês e espanhol online | YV English</title>
   <meta name="description" content="Aprenda inglês ou espanhol com aulas particulares online e ao vivo com a Yasmin. Estude com um plano feito para o seu objetivo. Solicite uma conversa inicial gratuita." />
   <meta name="keywords" content="aulas particulares de inglês, aulas particulares de espanhol, aulas de inglês online, aulas de espanhol online, professora de inglês, professora de espanhol, YV English, fluência em inglês, fluência em espanhol" />
@@ -79,24 +81,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=10" />
+  <link rel="stylesheet" href="style.css?v=11" />
   <link rel="stylesheet" href="daily.css?v=3" />
   <style>
-    .hero h1.hero-offer { font-size: clamp(2.25rem, 5vw, 4.75rem); margin-bottom: 14px; line-height: 1.05; text-wrap: balance; }
-    .hero .hero-tagline { color: var(--muted); font-size: clamp(1.13rem, 2vw, 1.5rem); font-weight: 700; margin: 0 0 14px; }
-    #yv-privacy{position:fixed;z-index:99;bottom:20px;left:20px;width:min(410px,calc(100% - 40px));max-height:66vh;overflow:auto;background:var(--paper);color:var(--ink);padding:21px;border-radius:22px;border:1px solid var(--line);box-shadow:0 12px 50px #14042833}
-    #yv-privacy strong{font:700 22px/1.2 'Playfair Display',serif;color:var(--purple)}
+    .hero h1.hero-offer { font-size: clamp(2rem, 4.5vw, 4.15rem); margin-bottom: 14px; line-height: 1.05; text-wrap: balance; }
+    #yv-privacy{margin-top:18px;background:var(--paper);color:var(--ink);padding:14px;border-radius:18px;border:1px solid var(--line);max-width:510px;text-align:left}
+    #yv-privacy strong{font:700 15px/1.2 Inter,sans-serif;color:var(--purple)}
     #yv-privacy strong:before{content:"";display:inline-block;width:10px;height:10px;background:var(--orange);border-radius:50%;margin-right:9px}
-    #yv-privacy p{font:400 14px/1.5 Inter,sans-serif;margin:10px 0 16px}
+    #yv-privacy p{font:400 14px/1.4 Inter,sans-serif;color:var(--ink);max-width:none;margin:5px 0 10px}
     #yv-privacy div{display:flex;gap:10px}
     #yv-privacy button{cursor:pointer;flex:1;background:var(--purple-2);color:var(--cream);border:0;border-radius:26px;min-height:44px;font:600 14px Inter,sans-serif}
     #yv-privacy button:hover{background:var(--purple-3)}
     #yv-privacy button:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
     #yv-review{cursor:pointer;background:none;border:0;padding:10px 0;color:var(--lavender-soft);text-decoration:underline;font:500 14px Inter,sans-serif;min-height:44px}
     @media(max-width:640px){
-      #yv-privacy{bottom:calc(12px + env(safe-area-inset-bottom));left:12px;width:calc(100% - 24px);padding:16px}
-      body.sticky-on #yv-privacy{bottom:calc(82px + env(safe-area-inset-bottom));max-height:55vh}
-      body:has(#yv-privacy:not([hidden])) .wa-float{visibility:hidden}
+      #yv-privacy{padding:12px;margin-top:14px}
+      body:has(#yv-privacy:not([hidden])):not(.sticky-on) .wa-float{visibility:hidden}
     }
   </style>
 </head>
@@ -106,7 +106,7 @@
   <nav class="nav" id="nav">
     <div class="nav-inner">
       <a href="#topo" class="nav-logo">
-        <img src="assets/logo-circular.webp" alt="YV English" />
+        <img src="/favicon.png" width="38" height="38" alt="YV English" />
         <span>YV English</span>
       </a>
 
@@ -149,10 +149,8 @@
             <span><b data-cd="s">00</b><small data-i18n="bf.s">seg</small></span>
           </span>
         </a>
-        <span class="pill" data-i18n="hero.eyebrow">Aulas particulares ao vivo · Inglês e Espanhol</span>
         <h1 class="hero-offer" data-i18n="hero.title">Aulas particulares de inglês e espanhol online</h1>
-        <p class="hero-tagline" data-i18n="hero.tagline">Pare de travar. <em>Comece a falar.</em></p>
-        <p class="hero-sub" data-i18n="hero.sub">Aulas ao vivo com a Yasmin, no seu ritmo. Você tem um plano feito para o seu objetivo e acompanhamento de verdade entre uma aula e outra.</p>
+        <p class="hero-sub" data-i18n="hero.sub">Sou a Yasmin. Dou aulas ao vivo no seu ritmo e acompanho seu progresso entre as aulas.</p>
 
         <div class="hero-ctas">
           <a class="btn btn-primary btn-lg" href="https://yvenglish.github.io/yv_novo_aluno_form/" target="_blank" rel="noopener" data-i18n="hero.cta" data-yv-contact-position="hero">Quero uma conversa gratuita</a>
@@ -167,12 +165,20 @@
             </span>
           </div>
         </div>
+        <aside hidden id="yv-privacy" aria-labelledby="yv-head" aria-describedby="yv-description" lang="pt-BR">
+          <strong id="yv-head"></strong>
+          <p id="yv-description"></p>
+          <div>
+            <button type="button" id="yv-no"></button>
+            <button type="button" id="yv-yes"></button>
+          </div>
+        </aside>
         <p class="hero-micro" data-i18n="hero.micro">✓ Gratuito &nbsp;·&nbsp; ✓ Online &nbsp;·&nbsp; ✓ Sem compromisso</p>
       </div>
 
       <div class="hero-visual">
         <div class="hero-photo">
-          <img src="assets/identidade.webp" srcset="assets/identidade-1024.webp 1024w, assets/identidade.webp 1537w" sizes="(max-width: 640px) calc((100vw - 48px) * 1.88), (max-width: 920px) 797px, 954px" width="1537" height="1023" fetchpriority="high" alt="Identidade visual YV English" />
+          <img src="assets/identidade.webp" srcset="assets/identidade-1024.webp 1024w, assets/identidade.webp 1537w" sizes="(max-width: 640px) calc((100vw - 48px) * 1.88), (max-width: 920px) 797px, 954px" width="1537" height="1023" fetchpriority="high" alt="Yasmin Vizeu, professora de inglês e espanhol" />
         </div>
         <div class="float-chip chip-en"><span class="dot"></span>English</div>
         <div class="float-chip chip-es"><span class="dot"></span>Español</div>
@@ -193,96 +199,23 @@
 
   <main>
 
-    <!-- DOR -->
-    <section class="section pain">
-      <div class="container pain-grid">
-        <div>
-          <span class="label" data-i18n="pain.label">Se você chegou até aqui…</span>
-          <h2 data-i18n="pain.title">Você não precisa de mais um app. <em>Precisa de direção.</em></h2>
-          <p class="lead" data-i18n="pain.close"><strong>O problema não é falta de capacidade.</strong> É estudar sem estrutura, sem prática e sem ninguém acompanhando de perto. É exatamente isso que a YV resolve.</p>
-        </div>
-        <ul class="pain-list">
-          <li data-i18n="pain.1">Estudou anos na escola e ainda trava na hora de falar.</li>
-          <li data-i18n="pain.2">Entende quando lê, mas se perde quando alguém fala rápido.</li>
-          <li data-i18n="pain.3">Já começou app, curso e vídeo no YouTube… e parou no meio do caminho.</li>
-          <li data-i18n="pain.4">Já deixou passar uma vaga, uma viagem ou uma conversa por causa do idioma.</li>
-          <li data-i18n="pain.5">Sabe a regra, mas na hora H a frase simplesmente não sai.</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- IDIOMAS -->
-    <section class="section langs" id="idiomas">
-      <div class="container">
-        <div class="head center">
-          <span class="label" data-i18n="langs.label">Dois idiomas, um método</span>
-          <h2 data-i18n="langs.title">Escolha seu idioma: <em>inglês ou espanhol</em></h2>
-          <p data-i18n="langs.sub">Escolha o seu idioma — ou os dois. O método, o acompanhamento e o cuidado são os mesmos.</p>
-        </div>
-
-        <div class="lang-cards">
-          <article class="lang-card lang-en">
-            <div class="lang-card-top">
-              <span class="tag" data-i18n="langs.en.tag">Inglês</span>
-              <h3>English</h3>
-              <p data-i18n="langs.en.text">O idioma da carreira global, da internet, dos filmes e das séries.</p>
-            </div>
-            <ul class="checks">
-              <li data-i18n="langs.en.1">Entrevistas, reuniões e trabalho remoto</li>
-              <li data-i18n="langs.en.2">Viagens sem depender de tradutor</li>
-              <li data-i18n="langs.en.3">Filmes e séries sem legenda</li>
-            </ul>
-            <a class="btn btn-light" href="#planos" data-pick-lang="en" data-i18n="langs.en.cta">Ver planos de inglês →</a>
-          </article>
-
-          <article class="lang-card lang-es">
-            <div class="lang-card-top">
-              <span class="tag" data-i18n="langs.es.tag">Espanhol</span>
-              <h3>Español</h3>
-              <p data-i18n="langs.es.text">O idioma dos nossos vizinhos — e de mais de 20 países no mundo.</p>
-            </div>
-            <ul class="checks">
-              <li data-i18n="langs.es.1">Viagens pela América Latina e Espanha</li>
-              <li data-i18n="langs.es.2">Negócios e oportunidades na região</li>
-              <li data-i18n="langs.es.3">Cultura, música e novas amizades</li>
-            </ul>
-            <a class="btn btn-light" href="#planos" data-pick-lang="es" data-i18n="langs.es.cta">Ver planos de espanhol →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- MÉTODO -->
-    <section class="section dark method" id="metodo">
-      <div class="container">
-        <div class="head method-head">
-          <div>
-            <span class="label orange" data-i18n="method.label">Método YV</span>
-            <h2 data-i18n="method.title">Como funcionam as <em>aulas personalizadas</em></h2>
+    <!-- SOBRE -->
+    <section class="section about" id="sobre">
+      <div class="container about-grid">
+        <div class="about-photo">
+          <img src="assets/yasmin-profissional.jpeg" alt="Yasmin Vizeu, fundadora da YV English" loading="lazy" />
+          <div class="about-badge">
+            <strong>10+</strong>
+            <span data-i18n="about.badge">anos estudando idiomas</span>
           </div>
-          <p data-i18n="method.sub">Uma professora que conhece seu nível, seus objetivos e seus pontos fracos — e um método pensado para você entender, praticar e não esquecer.</p>
         </div>
-        <div class="method-grid">
-          <article>
-            <span class="num">01</span>
-            <h3 data-i18n="method.1t">Entenda, não decore</h3>
-            <p data-i18n="method.1">Você aprende por que a frase funciona. Sem tradução palavra por palavra, sem decoreba.</p>
-          </article>
-          <article>
-            <span class="num">02</span>
-            <h3 data-i18n="method.2t">Explique para fixar</h3>
-            <p data-i18n="method.2">Com a Técnica de Feynman, você revisa explicando com suas palavras. Se consegue explicar, aprendeu de verdade.</p>
-          </article>
-          <article>
-            <span class="num">03</span>
-            <h3 data-i18n="method.3t">Revise no tempo certo</h3>
-            <p data-i18n="method.3">Com repetição espaçada, o conteúdo volta no momento em que você ia esquecer. É assim que o idioma fica.</p>
-          </article>
-          <article>
-            <span class="num">04</span>
-            <h3 data-i18n="method.4t">Do seu jeito</h3>
-            <p data-i18n="method.4">Suas séries, seu trabalho e suas viagens viram material de aula. Você aprende o que vai usar amanhã.</p>
-          </article>
+        <div>
+          <span class="label" data-i18n="about.label">Quem vai te acompanhar</span>
+          <h2 data-i18n="about.title">Oi, eu sou a <em>Yasmin.</em></h2>
+          <p data-i18n="about.1">Estudo inglês há mais de dez anos, falo inglês e espanhol e atualmente estou aprendendo francês.</p>
+          <p data-i18n="about.2">Como apaixonada por idiomas, já passei por todas as fases desse processo: empolgação, frustração, bloqueio, insegurança e progresso. Por isso, não vendo facilidade artificial.</p>
+          <p data-i18n="about.3">Aprender um idioma é desafiador — e é por isso que você não deveria fazer isso sozinho. Meu papel é caminhar com você até o idioma deixar de ser um bloqueio e virar uma porta aberta.</p>
+          <p class="signature">Yasmin Vizeu</p>
         </div>
       </div>
     </section>
@@ -314,137 +247,6 @@
         </div>
         <div class="center-cta">
           <a class="btn btn-primary btn-lg" href="https://yvenglish.github.io/yv_novo_aluno_form/" target="_blank" rel="noopener" data-i18n="proof.cta" data-yv-contact-position="testimonials">Quero uma conversa gratuita</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- FOTOS DAS AULAS -->
-    <section class="section photos">
-      <div class="container head">
-        <span class="label" data-i18n="photos.label">Por dentro das aulas</span>
-        <h2 data-i18n="photos.title">Conteúdo real, <em>do jeito que você gosta.</em></h2>
-      </div>
-      <div class="marquee">
-        <div class="marquee-track">
-          <figure class="photo-card"><img src="assets/aula1.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.1">Filmes, séries e notícias adaptados ao seu nível e aos seus interesses.</figcaption></figure>
-          <figure class="photo-card"><img src="assets/aula3.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.2">Leitura e interpretação para ampliar vocabulário e compreensão.</figcaption></figure>
-          <figure class="photo-card"><img src="assets/aula4.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.3">Cenas reais para aprender o idioma que as pessoas usam de verdade.</figcaption></figure>
-          <figure class="photo-card"><img src="assets/aula5.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.4">Atividades interativas para praticar, testar e consolidar.</figcaption></figure>
-          <figure class="photo-card"><img src="assets/aula6.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.5">Um Hub personalizado para continuar aprendendo fora da aula.</figcaption></figure>
-          <figure class="photo-card" aria-hidden="true"><img src="assets/aula1.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.1">Filmes, séries e notícias adaptados ao seu nível e aos seus interesses.</figcaption></figure>
-          <figure class="photo-card" aria-hidden="true"><img src="assets/aula3.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.2">Leitura e interpretação para ampliar vocabulário e compreensão.</figcaption></figure>
-          <figure class="photo-card" aria-hidden="true"><img src="assets/aula4.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.3">Cenas reais para aprender o idioma que as pessoas usam de verdade.</figcaption></figure>
-          <figure class="photo-card" aria-hidden="true"><img src="assets/aula5.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.4">Atividades interativas para praticar, testar e consolidar.</figcaption></figure>
-          <figure class="photo-card" aria-hidden="true"><img src="assets/aula6.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.5">Um Hub personalizado para continuar aprendendo fora da aula.</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- COMO COMEÇAR -->
-    <section class="section steps">
-      <div class="container">
-        <div class="head center">
-          <span class="label" data-i18n="steps.label">Como começar</span>
-          <h2 data-i18n="steps.title">Começar é simples.</h2>
-          <p data-i18n="steps.sub">Do primeiro contato à primeira aula, em quatro passos.</p>
-        </div>
-        <ol class="steps-grid">
-          <li>
-            <span class="num">1</span>
-            <h3 data-i18n="steps.1t">Preencha o formulário</h3>
-            <p data-i18n="steps.1">Conte rapidinho sobre você, seu nível e o que quer alcançar.</p>
-          </li>
-          <li class="featured">
-            <span class="num">2</span>
-            <h3 data-i18n="steps.2t">Conversa inicial gratuita</h3>
-            <p data-i18n="steps.2">Um encontro online e sem compromisso para entender seu nível, sua rotina e seu objetivo.</p>
-          </li>
-          <li>
-            <span class="num">3</span>
-            <h3 data-i18n="steps.3t">Seu plano sob medida</h3>
-            <p data-i18n="steps.3">Você recebe a recomendação do plano ideal e o caminho até o seu objetivo.</p>
-          </li>
-          <li>
-            <span class="num">4</span>
-            <h3 data-i18n="steps.4t">Comece a evoluir</h3>
-            <p data-i18n="steps.4">Aulas ao vivo, Hub do Aluno, revisões e acompanhamento contínuo.</p>
-          </li>
-        </ol>
-        <div class="center-cta">
-          <a class="btn btn-primary btn-lg" href="https://yvenglish.github.io/yv_novo_aluno_form/" target="_blank" rel="noopener" data-i18n="steps.cta" data-yv-contact-position="steps">Quero uma conversa gratuita</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- HUB -->
-    <section class="section hub">
-      <div class="container hub-grid">
-        <div>
-          <span class="label" data-i18n="hub.label">Hub do Aluno YV</span>
-          <h2 data-i18n="hub.title">A aula acaba. <em>Seu progresso, não.</em></h2>
-          <p class="lead" data-i18n="hub.sub">Entre uma aula e outra, tudo o que você precisa fica organizado em um só lugar — no celular ou no computador.</p>
-          <ul class="checks big">
-            <li data-i18n="hub.1"><strong>Aulas gravadas e material por semana</strong> para rever quando quiser.</li>
-            <li data-i18n="hub.2"><strong>Smart Review:</strong> flashcards com repetição espaçada para não esquecer.</li>
-            <li data-i18n="hub.3"><strong>Conteúdos reais</strong> adaptados ao seu nível, como o The Fluency Times.</li>
-            <li data-i18n="hub.4"><strong>Certificado</strong> emitido pela YV a cada módulo concluído.</li>
-          </ul>
-          <a class="btn btn-light daily-link" href="#experimente-um-daily" data-i18n="hub.daily">Experimentar um Daily</a>
-        </div>
-        <div class="hub-visual">
-          <img src="assets/mockuptransparente.webp" width="1080" height="1350" alt="Hub do Aluno YV no celular e no computador" loading="lazy" />
-        </div>
-      </div>
-      <section class="container yv-sample" aria-labelledby="daily-title" id="experimente-um-daily" data-yv-daily>
-        <div class="yv-sample-card">
-          <div class="yv-sample-head">
-            <div>
-              <p class="yv-sample-kicker" data-yv-ui="0">Experimente sem login</p>
-              <h2 id="daily-title" data-yv-ui="1">Seu primeiro Daily</h2>
-              <p class="yv-sample-sub" data-yv-ui="2">Toque nas expressões destacadas para ver a tradução e responda no fim.</p>
-            </div>
-            <div class="yv-sample-switch" role="group" aria-label="Idioma do exercício">
-              <button type="button" data-yv-language="en" data-yv-ui="3" aria-pressed="true">Inglês</button>
-              <button type="button" data-yv-language="es" data-yv-ui="4" aria-pressed="false">Espanhol</button>
-            </div>
-          </div>
-          <div class="yv-sample-grid">
-            <div>
-              <h3 data-yv-title lang="en">At the checkout</h3>
-              <div class="yv-sample-reading" data-yv-reading lang="en"></div>
-            </div>
-            <div class="yv-sample-quiz">
-              <h3 class="yv-sample-q" data-yv-question lang="en"></h3>
-              <div data-yv-answers lang="en"></div>
-              <p class="yv-sample-result" data-yv-feedback role="status" aria-live="polite"></p>
-            </div>
-          </div>
-          <div class="yv-sample-foot">
-            <p class="yv-sample-note" data-yv-ui="5">Quer praticar com acompanhamento?</p>
-            <a data-yv-contact-position="daily_sample" class="yv-sample-cta" data-yv-ui="6" href="https://yvenglish.github.io/yv_novo_aluno_form/">Quero uma conversa gratuita</a>
-          </div>
-          <noscript><p>Ative o JavaScript para experimentar o diálogo e o exercício.</p></noscript>
-        </div>
-      </section>
-    </section>
-
-    <!-- SOBRE -->
-    <section class="section about" id="sobre">
-      <div class="container about-grid">
-        <div class="about-photo">
-          <img src="assets/yasmin-profissional.jpeg" alt="Yasmin Vizeu, fundadora da YV English" loading="lazy" />
-          <div class="about-badge">
-            <strong>10+</strong>
-            <span data-i18n="about.badge">anos estudando idiomas</span>
-          </div>
-        </div>
-        <div>
-          <span class="label" data-i18n="about.label">Quem vai te acompanhar</span>
-          <h2 data-i18n="about.title">Oi, eu sou a <em>Yasmin.</em></h2>
-          <p data-i18n="about.1">Estudo inglês há mais de dez anos, falo inglês e espanhol e atualmente estou aprendendo francês.</p>
-          <p data-i18n="about.2">Como apaixonada por idiomas, já passei por todas as fases desse processo: empolgação, frustração, bloqueio, insegurança e progresso. Por isso, não vendo facilidade artificial.</p>
-          <p data-i18n="about.3">Aprender um idioma é desafiador — e é por isso que você não deveria fazer isso sozinho. Meu papel é caminhar com você até o idioma deixar de ser um bloqueio e virar uma porta aberta.</p>
-          <p class="signature">Yasmin Vizeu</p>
         </div>
       </div>
     </section>
@@ -580,6 +382,192 @@
       </div>
     </section>
 
+    <!-- IDIOMAS -->
+    <section class="section langs" id="idiomas">
+      <div class="container">
+        <div class="head center">
+          <span class="label" data-i18n="langs.label">Dois idiomas, um método</span>
+          <h2 data-i18n="langs.title">Escolha seu idioma: <em>inglês ou espanhol</em></h2>
+          <p data-i18n="langs.sub">Escolha o seu idioma — ou os dois. O método, o acompanhamento e o cuidado são os mesmos.</p>
+        </div>
+
+        <div class="lang-cards">
+          <article class="lang-card lang-en">
+            <div class="lang-card-top">
+              <span class="tag" data-i18n="langs.en.tag">Inglês</span>
+              <h3>English</h3>
+              <p data-i18n="langs.en.text">O idioma da carreira global, da internet, dos filmes e das séries.</p>
+            </div>
+            <ul class="checks">
+              <li data-i18n="langs.en.1">Entrevistas, reuniões e trabalho remoto</li>
+              <li data-i18n="langs.en.2">Viagens sem depender de tradutor</li>
+              <li data-i18n="langs.en.3">Filmes e séries sem legenda</li>
+            </ul>
+            <a class="btn btn-light" href="#planos" data-pick-lang="en" data-i18n="langs.en.cta">Ver planos de inglês →</a>
+          </article>
+
+          <article class="lang-card lang-es">
+            <div class="lang-card-top">
+              <span class="tag" data-i18n="langs.es.tag">Espanhol</span>
+              <h3>Español</h3>
+              <p data-i18n="langs.es.text">O idioma dos nossos vizinhos — e de mais de 20 países no mundo.</p>
+            </div>
+            <ul class="checks">
+              <li data-i18n="langs.es.1">Viagens pela América Latina e Espanha</li>
+              <li data-i18n="langs.es.2">Negócios e oportunidades na região</li>
+              <li data-i18n="langs.es.3">Cultura, música e novas amizades</li>
+            </ul>
+            <a class="btn btn-light" href="#planos" data-pick-lang="es" data-i18n="langs.es.cta">Ver planos de espanhol →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MÉTODO -->
+    <section class="section dark method" id="metodo">
+      <div class="container">
+        <div class="head method-head">
+          <div>
+            <span class="label orange" data-i18n="method.label">Método YV</span>
+            <h2 data-i18n="method.title">Como funcionam as <em>aulas personalizadas</em></h2>
+          </div>
+          <p data-i18n="method.sub">Uma professora que conhece seu nível, seus objetivos e seus pontos fracos — e um método pensado para você entender, praticar e não esquecer.</p>
+        </div>
+        <div class="method-grid">
+          <article>
+            <span class="num">01</span>
+            <h3 data-i18n="method.1t">Entenda, não decore</h3>
+            <p data-i18n="method.1">Você aprende por que a frase funciona. Sem tradução palavra por palavra, sem decoreba.</p>
+          </article>
+          <article>
+            <span class="num">02</span>
+            <h3 data-i18n="method.2t">Explique para fixar</h3>
+            <p data-i18n="method.2">Com a Técnica de Feynman, você revisa explicando com suas palavras. Se consegue explicar, aprendeu de verdade.</p>
+          </article>
+          <article>
+            <span class="num">03</span>
+            <h3 data-i18n="method.3t">Revise no tempo certo</h3>
+            <p data-i18n="method.3">Com repetição espaçada, o conteúdo volta no momento em que você ia esquecer. É assim que o idioma fica.</p>
+          </article>
+          <article>
+            <span class="num">04</span>
+            <h3 data-i18n="method.4t">Do seu jeito</h3>
+            <p data-i18n="method.4">Suas séries, seu trabalho e suas viagens viram material de aula. Você aprende o que vai usar amanhã.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO COMEÇAR -->
+    <section class="section steps">
+      <div class="container">
+        <div class="head center">
+          <span class="label" data-i18n="steps.label">Como começar</span>
+          <h2 data-i18n="steps.title">Começar é simples.</h2>
+          <p data-i18n="steps.sub">Do primeiro contato à primeira aula, em quatro passos.</p>
+        </div>
+        <ol class="steps-grid">
+          <li>
+            <span class="num">1</span>
+            <h3 data-i18n="steps.1t">Preencha o formulário</h3>
+            <p data-i18n="steps.1">Conte rapidinho sobre você, seu nível e o que quer alcançar.</p>
+          </li>
+          <li class="featured">
+            <span class="num">2</span>
+            <h3 data-i18n="steps.2t">Conversa inicial gratuita</h3>
+            <p data-i18n="steps.2">Um encontro online e sem compromisso para entender seu nível, sua rotina e seu objetivo.</p>
+          </li>
+          <li>
+            <span class="num">3</span>
+            <h3 data-i18n="steps.3t">Seu plano sob medida</h3>
+            <p data-i18n="steps.3">Você recebe a recomendação do plano ideal e o caminho até o seu objetivo.</p>
+          </li>
+          <li>
+            <span class="num">4</span>
+            <h3 data-i18n="steps.4t">Comece a evoluir</h3>
+            <p data-i18n="steps.4">Aulas ao vivo, Hub do Aluno, revisões e acompanhamento contínuo.</p>
+          </li>
+        </ol>
+        <div class="center-cta">
+          <a class="btn btn-primary btn-lg" href="https://yvenglish.github.io/yv_novo_aluno_form/" target="_blank" rel="noopener" data-i18n="steps.cta" data-yv-contact-position="steps">Quero uma conversa gratuita</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- HUB -->
+    <section class="section hub">
+      <div class="container hub-grid">
+        <div>
+          <span class="label" data-i18n="hub.label">Hub do Aluno YV</span>
+          <h2 data-i18n="hub.title">A aula acaba. <em>Seu progresso, não.</em></h2>
+          <p class="lead" data-i18n="hub.sub">Entre uma aula e outra, tudo o que você precisa fica organizado em um só lugar — no celular ou no computador.</p>
+          <ul class="checks big">
+            <li data-i18n="hub.1"><strong>Aulas gravadas e material por semana</strong> para rever quando quiser.</li>
+            <li data-i18n="hub.2"><strong>Smart Review:</strong> flashcards com repetição espaçada para não esquecer.</li>
+            <li data-i18n="hub.3"><strong>Conteúdos reais</strong> adaptados ao seu nível, como o The Fluency Times.</li>
+            <li data-i18n="hub.4"><strong>Certificado</strong> emitido pela YV a cada módulo concluído.</li>
+          </ul>
+          <a class="btn btn-light daily-link" href="#experimente-um-daily" data-i18n="hub.daily">Experimentar um Daily</a>
+        </div>
+        <div class="hub-visual">
+          <img src="assets/mockuptransparente.webp" width="1080" height="1350" alt="Hub do Aluno YV no celular e no computador" loading="lazy" />
+        </div>
+      </div>
+      <section class="container yv-sample" aria-labelledby="daily-title" id="experimente-um-daily" data-yv-daily>
+        <div class="yv-sample-card">
+          <div class="yv-sample-head">
+            <div>
+              <p class="yv-sample-kicker" data-yv-ui="0">Experimente sem login</p>
+              <h2 id="daily-title" data-yv-ui="1">Seu primeiro Daily</h2>
+              <p class="yv-sample-sub" data-yv-ui="2">Toque nas expressões destacadas para ver a tradução e responda no fim.</p>
+            </div>
+            <div class="yv-sample-switch" role="group" aria-label="Idioma do exercício">
+              <button type="button" data-yv-language="en" data-yv-ui="3" aria-pressed="true">Inglês</button>
+              <button type="button" data-yv-language="es" data-yv-ui="4" aria-pressed="false">Espanhol</button>
+            </div>
+          </div>
+          <div class="yv-sample-grid">
+            <div>
+              <h3 data-yv-title lang="en">At the checkout</h3>
+              <div class="yv-sample-reading" data-yv-reading lang="en"></div>
+            </div>
+            <div class="yv-sample-quiz">
+              <h3 class="yv-sample-q" data-yv-question lang="en"></h3>
+              <div data-yv-answers lang="en"></div>
+              <p class="yv-sample-result" data-yv-feedback role="status" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="yv-sample-foot">
+            <p class="yv-sample-note" data-yv-ui="5">Quer praticar com acompanhamento?</p>
+            <a data-yv-contact-position="daily_sample" class="yv-sample-cta" data-yv-ui="6" href="https://yvenglish.github.io/yv_novo_aluno_form/">Quero uma conversa gratuita</a>
+          </div>
+          <noscript><p>Ative o JavaScript para experimentar o diálogo e o exercício.</p></noscript>
+        </div>
+      </section>
+    </section>
+
+    <!-- FOTOS DAS AULAS -->
+    <section class="section photos">
+      <div class="container head">
+        <span class="label" data-i18n="photos.label">Por dentro das aulas</span>
+        <h2 data-i18n="photos.title">Conteúdo real, <em>do jeito que você gosta.</em></h2>
+      </div>
+      <div class="marquee">
+        <div class="marquee-track">
+          <figure class="photo-card"><img src="assets/aula1.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.1">Filmes, séries e notícias adaptados ao seu nível e aos seus interesses.</figcaption></figure>
+          <figure class="photo-card"><img src="assets/aula3.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.2">Leitura e interpretação para ampliar vocabulário e compreensão.</figcaption></figure>
+          <figure class="photo-card"><img src="assets/aula4.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.3">Cenas reais para aprender o idioma que as pessoas usam de verdade.</figcaption></figure>
+          <figure class="photo-card"><img src="assets/aula5.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.4">Atividades interativas para praticar, testar e consolidar.</figcaption></figure>
+          <figure class="photo-card"><img src="assets/aula6.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.5">Um Hub personalizado para continuar aprendendo fora da aula.</figcaption></figure>
+          <figure class="photo-card" aria-hidden="true"><img src="assets/aula1.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.1">Filmes, séries e notícias adaptados ao seu nível e aos seus interesses.</figcaption></figure>
+          <figure class="photo-card" aria-hidden="true"><img src="assets/aula3.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.2">Leitura e interpretação para ampliar vocabulário e compreensão.</figcaption></figure>
+          <figure class="photo-card" aria-hidden="true"><img src="assets/aula4.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.3">Cenas reais para aprender o idioma que as pessoas usam de verdade.</figcaption></figure>
+          <figure class="photo-card" aria-hidden="true"><img src="assets/aula5.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.4">Atividades interativas para praticar, testar e consolidar.</figcaption></figure>
+          <figure class="photo-card" aria-hidden="true"><img src="assets/aula6.jpeg" alt="" loading="lazy"><figcaption data-i18n="photos.5">Um Hub personalizado para continuar aprendendo fora da aula.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
     <!-- FAQ -->
     <section class="section faq" id="duvidas">
       <div class="container faq-grid">
@@ -680,16 +668,9 @@
     <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
   </a>
 
-  <script src="script.js?v=14"></script>
+  <script src="script.js?v=15"></script>
   <script src="daily.js?v=2"></script>
-  <aside hidden id="yv-privacy" aria-labelledby="yv-head" aria-describedby="yv-description" lang="pt-BR">
-    <strong id="yv-head"></strong>
-    <p id="yv-description"></p>
-    <div>
-      <button type="button" id="yv-no"></button>
-      <button type="button" id="yv-yes"></button>
-    </div>
-  </aside>
+
   <script>
   (() => {
     const byId = id => document.getElementById('yv-' + id);
@@ -699,8 +680,8 @@
       card.lang = es ? 'es' : 'pt-BR';
       byId('head').textContent = es ? 'Tu privacidad' : 'Sua privacidade';
       byId('description').textContent = es
-        ? 'Con tu permiso, usamos cookies de Google Analytics para saber cómo se usa el sitio. Puedes cambiar tu elección en «Preferencias de cookies» al pie de la página.'
-        : 'Com sua permissão, usamos cookies do Google Analytics para entender como o site é usado. Você pode mudar sua escolha em “Preferências de cookies” no rodapé.';
+        ? '¿Aceptas cookies de Google Analytics para medir visitas? Puedes cambiar tu elección al pie de la página.'
+        : 'Aceita cookies do Google Analytics para medir visitas? Você pode mudar a escolha no rodapé.';
       byId('no').textContent = es ? 'Rechazar' : 'Recusar';
       byId('yes').textContent = es ? 'Aceptar' : 'Aceitar';
       review.textContent = es ? 'Preferencias de cookies' : 'Preferências de cookies';
@@ -782,6 +763,7 @@
     let reviewing = false;
     review.onclick = () => {
       reviewing = true;
+      review.after(card);
       card.hidden = false;
       byId('no').focus();
     };
@@ -789,7 +771,7 @@
       byId(value).onclick = () => {
         try { localStorage.setItem(key,value); } catch {}
         apply(value);
-        if (reviewing) review.focus();
+        if (reviewing) { review.focus(); reviewing = false; }
       };
     }
     window.addEventListener('storage', e => {

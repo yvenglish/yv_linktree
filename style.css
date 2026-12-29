@@ -32,7 +32,7 @@ a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
 h1,h2,h3{margin:0}
 .container{width:min(1160px,calc(100% - 40px));margin:0 auto}
-.section{padding:110px 0;position:relative}
+.section{padding:76px 0;position:relative}
 
 /* ---------- Tipografia ---------- */
 h1,h2{font-family:var(--serif);font-weight:700;color:var(--purple);letter-spacing:-.03em;line-height:1.02}
@@ -82,20 +82,20 @@ h1 em,h2 em{font-style:italic;font-weight:600;color:var(--orange-2)}
 .menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 
 /* ---------- Hero ---------- */
-.hero{padding:150px 0 70px;position:relative;overflow:hidden}
+.hero{padding:100px 0 44px;position:relative;overflow:hidden}
 .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 12% 20%,rgba(142,111,230,.16),transparent 38%),radial-gradient(circle at 90% 8%,rgba(225,121,34,.12),transparent 30%);z-index:-1}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
 .pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.84rem;font-weight:700;color:var(--purple-3);box-shadow:var(--shadow-sm)}
 .pill:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--orange-2);box-shadow:0 0 0 4px rgba(225,121,34,.18)}
-.hero h1{font-size:clamp(3rem,7vw,5.8rem);margin:26px 0 24px;line-height:.98}
+.hero h1{font-size:clamp(3rem,7vw,5.8rem);margin:0 0 24px;line-height:.98}
 .hero h1 em{display:inline-block}
 .hero-sub{font-size:clamp(1.05rem,1.6vw,1.22rem);line-height:1.7;color:var(--muted);max-width:540px;margin:0}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .hero-micro{margin:16px 0 0;font-size:.88rem;font-weight:600;color:var(--muted)}
 
 .hero-visual{position:relative}
 .hero-photo{border-radius:220px 220px var(--r-lg) var(--r-lg);overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow);border:8px solid #fff}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:40% center}
+.hero-photo img{transform:rotate(180deg);width:100%;height:100%;object-fit:cover;object-position:40% center}
 .float-chip{position:absolute;display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:10px 16px;font-family:var(--serif);font-style:italic;font-weight:600;font-size:1.05rem;color:var(--purple);box-shadow:var(--shadow-sm);animation:bob 5s ease-in-out infinite}
 .float-chip .dot{width:9px;height:9px;border-radius:50%;background:var(--lavender)}
 .chip-en{top:16%;left:-28px}
@@ -330,7 +330,7 @@ h1 em,h2 em{font-style:italic;font-weight:600;color:var(--orange-2)}
   .hero-visual{max-width:440px;margin:0 auto;width:100%}
   .chip-en{left:-8px}.chip-es{right:-8px}
   .float-quote{left:-8px}
-  .hero-strip{grid-template-columns:repeat(2,1fr);margin-top:60px}
+  .hero-strip{grid-template-columns:repeat(2,1fr);margin-top:32px}
   .lang-cards{grid-template-columns:1fr}
   .lang-card{min-height:auto}
   .proof-grid{grid-template-columns:1fr}
@@ -344,12 +344,19 @@ h1 em,h2 em{font-style:italic;font-weight:600;color:var(--orange-2)}
 
 @media (max-width:640px){
   .container,.nav-inner{width:calc(100% - 32px)}
-  .section{padding:68px 0}
+  .section{padding:44px 0}
   .head,.head.center{margin-bottom:38px}
   .nav-cta{display:none}
-  .nav-logo span{display:none}
-  .hero{padding-top:104px}
-  .hero h1{font-size:clamp(2.7rem,13vw,3.6rem)}
+  .nav-logo span{font-size:.9rem}
+  .nav-inner{gap:6px}
+  .nav-actions{gap:4px}
+  .hero{padding-top:84px}
+  .hero .hero-ctas{margin-top:16px}
+  .hero-sub{font-size:1rem;line-height:1.5}
+  .hero .hero-ctas .btn{padding:14px 10px;font-size:.98rem}
+  .hero .hero-micro{font-size:.8rem}
+  .about-photo{max-width:260px}
+  .about-grid{gap:24px}
   .hero-ctas .btn{width:100%}
   .hero-micro{text-align:center}
   .float-chip{font-size:.92rem;padding:8px 13px}
@@ -486,7 +493,7 @@ h1 em,h2 em{font-style:italic;font-weight:600;color:var(--orange-2)}
 @media (max-width:640px){
   .cta-bf{width:100%}
   .hero-ctas .cta-bf .btn{width:100%}
-  .hero-ctas{gap:18px}
+  .hero-ctas{gap:10px}
 }
 
 /* Faixa de Black Friday no início do hero (só no computador) */

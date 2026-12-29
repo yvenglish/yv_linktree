@@ -21,10 +21,8 @@ const ES = {
   'nav.cta': 'Quiero una conversación gratuita',
   'footer.whatsapp': 'Resolver dudas por WhatsApp',
 
-  'hero.eyebrow': 'Clases particulares en vivo · Inglés y Español',
   'hero.title': 'Clases particulares de inglés y español online',
-  'hero.tagline': 'Deja de bloquearte. <em>Empieza a hablar.</em>',
-  'hero.sub': 'Clases en vivo con Yasmin, a tu ritmo. Tienes un plan adaptado a tu objetivo y acompañamiento de verdad entre clases.',
+  'hero.sub': 'Soy Yasmin. Doy clases en vivo a tu ritmo y sigo tu progreso entre clases.',
   'hero.cta': 'Quiero una conversación gratuita',
   'hero.cta2': 'Ver planes',
   'hero.micro': '✓ Gratis &nbsp;·&nbsp; ✓ Online &nbsp;·&nbsp; ✓ Sin compromiso',
