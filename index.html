@@ -98,6 +98,13 @@
       #yv-privacy{padding:12px;margin-top:14px}
       body:has(#yv-privacy:not([hidden])):not(.sticky-on) .wa-float{visibility:hidden}
     }
+    .about-photo{width:100%}
+    .hero-strip a{align-self:flex-start;font-size:.88rem;font-weight:600;color:var(--purple);text-decoration:underline;text-underline-offset:3px;padding-block:5px}
+    @media(max-width:340px){
+      #yv-privacy{margin-top:8px;padding:10px}
+      #yv-privacy p{margin:3px 0 6px;line-height:1.3}
+      .hero-kicker{margin:7px 0}
+    }
   </style>
 </head>
 <body>
@@ -133,7 +140,7 @@
   </nav>
 
   <!-- HERO -->
-  <header class="hero" id="topo">
+  <header class="hero" id="topo" tabindex="-1">
     <div class="container hero-grid">
       <div class="hero-copy">
         <!-- Black Friday no computador: faixa no início do hero (no celular fica no botão "Ver planos") -->
@@ -153,7 +160,7 @@
         <a class="enrollment-pill" href="#matriculas" data-i18n="enroll.pill">Matrículas abertas · Inglês e espanhol ↗</a>
         <p class="hero-kicker">YV · Language Academy &amp; Method</p>
         <h1 class="hero-offer" data-i18n="hero.title">Inglês e espanhol.<br>Da compreensão<br><em>à conversa.</em></h1>
-        <p class="hero-sub" data-i18n="hero.sub">Com a Yasmin, você entende a lógica do idioma e pratica com o que faz parte da sua vida.</p>
+        <p class="hero-sub" data-i18n="hero.sub">Pratique conversas do dia a dia em aulas online ao vivo com a Yasmin.</p>
 
         <div class="hero-ctas">
           <a class="btn btn-primary btn-lg" href="https://yvenglish.github.io/yv_novo_aluno_form/" target="_blank" rel="noopener" data-i18n="hero.cta" data-yv-contact-position="hero">Quero uma conversa gratuita</a>
@@ -194,9 +201,9 @@
     </div>
 
     <div class="container hero-strip">
-      <div><strong data-i18n="strip.1t">100% ao vivo</strong><span data-i18n="strip.1">Individual, em dupla ou em turma reduzida</span></div>
+      <div><strong data-i18n="strip.1t">100% ao vivo</strong><span data-i18n="strip.1">Individual, em dupla ou em turma reduzida</span><a href="#sobre" data-i18n="strip.teacher">Conheça a Yasmin</a></div>
       <div><strong data-i18n="strip.2t">Sob medida</strong><span data-i18n="strip.2">Conteúdo pensado para o seu objetivo</span></div>
-      <div><strong data-i18n="strip.3t">Hub do Aluno</strong><span data-i18n="strip.3">Aulas gravadas, material e revisão</span></div>
+      <div><strong data-i18n="strip.3t">Hub do Aluno</strong><span data-i18n="strip.3">Aulas gravadas, material e revisão</span><a href="#experimente-um-daily" data-i18n="strip.practice">Praticar sem login</a></div>
       <div><strong data-i18n="strip.4t">Certificado</strong><span data-i18n="strip.4">A cada módulo concluído</span></div>
     </div>
   </header>
@@ -206,7 +213,7 @@
   <main>
 
     <!-- MATRÍCULAS ABERTAS -->
-    <section class="section enrollment" id="matriculas" aria-labelledby="enrollment-title">
+    <section class="section enrollment" id="matriculas" tabindex="-1" aria-labelledby="enrollment-title">
       <div class="container">
         <div class="head enrollment-head">
           <div><span class="label" data-i18n="enroll.label">Matrículas abertas</span>
@@ -238,7 +245,7 @@
             <h4>English <em>Duo.</em></h4>
             <p data-i18n="enroll.duo.text">Duas pessoas, um objetivo em comum. Pratique, troque e avance com alguém ao seu lado.</p>
             <div class="format-bottom"><span class="enrollment-continuous" data-i18n="enroll.continuous">Aprendizado contínuo</span>
-            <a class="enrollment-link" href="#planos" data-pick-lang="en" data-i18n="enroll.duo.cta">Explorar o Duo ↗</a></div>
+            <a class="enrollment-link" href="#planos" data-pick-lang="en" data-i18n="enroll.duo.cta">Ver preços em dupla ↗</a></div>
           </article>
           <article class="enrollment-card enrollment-individual">
             <div class="format-mark" aria-hidden="true"><span>1:1</span></div>
@@ -280,7 +287,7 @@
     </section>
 
     <!-- SOBRE -->
-    <section class="section about" id="sobre">
+    <section class="section about" id="sobre" tabindex="-1">
       <div class="container about-grid">
         <div class="about-photo">
           <img src="assets/yasmin-profissional.jpeg" alt="Yasmin Vizeu, fundadora da YV English" loading="lazy" />
@@ -340,7 +347,7 @@
     </section>
 
     <!-- PLANOS -->
-    <section class="section dark plans" id="planos">
+    <section class="section dark plans" id="planos" tabindex="-1">
       <div class="container">
         <div class="head center">
           <span class="label orange" data-i18n="plans.label">Planos</span>
@@ -474,7 +481,7 @@
     </section>
 
     <!-- IDIOMAS -->
-    <section class="section langs" id="idiomas">
+    <section class="section langs" id="idiomas" tabindex="-1">
       <div class="container">
         <div class="head center">
           <span class="label" data-i18n="langs.label">Dois idiomas, um método</span>
@@ -515,7 +522,7 @@
     </section>
 
     <!-- MÉTODO -->
-    <section class="section dark method" id="metodo">
+    <section class="section dark method" id="metodo" tabindex="-1">
       <div class="container">
         <div class="head method-head">
           <div>
@@ -601,7 +608,7 @@
             <li data-i18n="hub.4"><strong>Certificado</strong> emitido pela YV a cada módulo concluído.</li>
           </ul>
       </div>
-      <section class="container yv-sample" aria-labelledby="daily-title" id="experimente-um-daily" data-yv-daily>
+      <section class="container yv-sample" aria-labelledby="daily-title" id="experimente-um-daily" tabindex="-1" data-yv-daily>
         <div class="yv-sample-card">
           <div class="yv-sample-head">
             <div>
@@ -657,7 +664,7 @@
     </section>
 
     <!-- FAQ -->
-    <section class="section faq" id="duvidas">
+    <section class="section faq" id="duvidas" tabindex="-1">
       <div class="container faq-grid">
         <div>
           <span class="label" data-i18n="faq.label">Dúvidas frequentes</span>
@@ -757,7 +764,7 @@
     <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
   </a>
 
-  <script src="script.js?v=2027-2"></script>
+  <script src="script.js?v=2027-3"></script>
   <script src="daily.js?v=2"></script>
 
   <script>
@@ -769,8 +776,8 @@
       card.lang = es ? 'es' : 'pt-BR';
       byId('head').textContent = es ? 'Tu privacidad' : 'Sua privacidade';
       byId('description').textContent = es
-        ? '¿Aceptas cookies de Google Analytics para medir visitas? Puedes cambiar tu elección al pie de la página.'
-        : 'Aceita cookies do Google Analytics para medir visitas? Você pode mudar a escolha no rodapé.';
+        ? '¿Cookies de Google Analytics para medir visitas? Cambia tu elección al pie de página.'
+        : 'Aceita cookies do Google Analytics para medir visitas? Altere no rodapé.';
       byId('no').textContent = es ? 'Rechazar' : 'Recusar';
       byId('yes').textContent = es ? 'Aceptar' : 'Aceitar';
       review.textContent = es ? 'Preferencias de cookies' : 'Preferências de cookies';
